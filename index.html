@@ -1,0 +1,2212 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" type="image/png" href="assets/a001.png">
+<link rel="apple-touch-icon" href="assets/a002.png">
+<title>久留米市ろうあ協会 ホームページ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --indigo:#16294d; --indigo2:#1e3a5f; --indigo3:#2b4f7a;
+  --paper:#f7f8fa; --card:#ffffff; --ink:#172033; --muted:#4a5568;
+  --line:#d7dde8; --accent:#c98a2e; --accent-bg:#fdf3e0;
+  --kasuri:#1b365f; --photo-bg:#e9edf3;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --paper:#0f1626; --card:#18243d; --ink:#eef2f8; --muted:#b8c2d4; --line:#2e3f5f; --accent-bg:#2e2410; --photo-bg:#0c1424; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;font-size:17.5px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:var(--indigo3)} @media(prefers-color-scheme:dark){a{color:#9ec2ff}}
+img{max-width:100%;display:block}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+/* top bar */
+.topbar{background:var(--indigo);color:#fff}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:10px;padding-bottom:10px}
+.topbar .org{font-weight:900;letter-spacing:.04em;font-size:15px;display:flex;align-items:center;gap:10px}
+.topbar .org-logo{width:46px;height:46px;border-radius:50%;background:#fff;object-fit:cover;flex:0 0 auto;box-shadow:0 0 0 2px rgba(255,255,255,.95)}
+.hero-title-row{display:flex;align-items:center;gap:18px;margin:18px 0 6px}
+.hero-logo{width:92px;height:92px;border-radius:50%;background:#fff;object-fit:cover;flex:0 0 auto;box-shadow:0 2px 10px rgba(0,0,0,.28)}
+.hero-title-row h1{margin:0}
+.footer-brand{display:flex;align-items:center;gap:10px}
+.footer-logo{width:38px;height:38px;border-radius:50%;background:#fff;object-fit:cover;flex:0 0 auto;border:1px solid var(--line)}
+.topbar .y10{font-size:13.5px;background:rgba(255,255,255,.16);padding:3px 10px;border-radius:999px;white-space:nowrap}
+nav.main{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+nav.main .wrap{display:flex;gap:2px;flex-wrap:wrap;padding-top:0;padding-bottom:0}
+nav.main a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;padding:12px 13px;white-space:nowrap;border-bottom:3px solid transparent}
+nav.main a:hover{border-bottom-color:var(--accent);color:var(--indigo)}
+/* hero */
+.hero{background:var(--indigo);color:#fff;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1fr 158px .72fr;gap:0}
+.hero-text{padding:38px 28px 34px 0}
+.hero-kicker{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.08em;background:rgba(255,255,255,.14);padding:5px 12px;border-radius:999px}
+.hero h1{font-family:"Noto Serif JP",serif;font-size:42px;line-height:1.25;margin:18px 0 6px;font-weight:900}
+.hero h1 small{display:block;font-size:18px;font-family:"Noto Sans JP",sans-serif;font-weight:700;letter-spacing:.14em;opacity:.85;margin-bottom:8px}
+.hero p.lead{font-size:18.5px;line-height:1.9;margin:14px 0 20px;color:#e6ecf5;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;text-decoration:none;font-weight:800;font-size:16px;padding:11px 18px;border-radius:8px}
+.btn-gold{background:var(--accent);color:#fff}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.7)}
+.hero-img{position:relative;min-height:320px}
+.hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.hero-img figcaption{position:absolute;left:12px;bottom:12px;background:rgba(10,20,40,.72);color:#fff;font-size:13px;padding:4px 10px;border-radius:6px}
+.hero-sign{position:relative;margin:30px 24px 30px 2px;border-radius:10px;overflow:hidden;background:#f0ede8;border:1px solid rgba(255,255,255,.35)}
+.hero-sign img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.hero-sign figcaption{position:absolute;left:8px;right:8px;bottom:8px;background:rgba(10,20,40,.72);color:#fff;font-size:12px;padding:3px 8px;border-radius:6px;text-align:center}
+.kasuri-strip{height:14px;background-image:url("assets/a003.webp");background-size:cover;background-position:center}
+/* sections */
+section{padding:34px 0 6px}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:16px}
+.sec-head h2{font-family:"Noto Serif JP",serif;font-size:27px;margin:0;line-height:1.3;color:var(--indigo)}
+@media(prefers-color-scheme:dark){.sec-head h2{color:#dbe7ff}}
+.sec-head .en{font-size:12.5px;letter-spacing:.16em;font-weight:800;color:var(--accent);text-transform:uppercase}
+.sec-lead{color:var(--muted);margin:0 0 18px;max-width:44em}
+/* news */
+.news{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.news a.row{display:flex;gap:16px;align-items:flex-start;padding:16px 46px 16px 18px;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line);position:relative}
+.news a.row:last-child{border-bottom:none}
+.news a.row:hover{background:var(--accent-bg)}
+.news a.row:hover h3{text-decoration:underline;text-underline-offset:3px}
+.news a.row:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.news-arrow{position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:28px;font-weight:900;line-height:1;color:var(--accent);pointer-events:none}
+.date{flex:0 0 auto;background:var(--indigo);color:#fff;font-weight:800;font-size:14.5px;padding:4px 10px;border-radius:6px;text-align:center;line-height:1.5}
+.date small{display:block;font-size:12px;opacity:.85;font-weight:500}
+.news h3{margin:2px 0 2px;font-size:17.5px;line-height:1.6}
+.news p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.7}
+.tag{display:inline-block;font-size:12.5px;font-weight:800;color:var(--indigo3);background:#e8eef7;padding:1px 8px;border-radius:999px;margin-left:6px;vertical-align:2px}
+@media(prefers-color-scheme:dark){.tag{background:#24365e;color:#cfe0ff}}
+/* about grid */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.act-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.act-card .num{font-family:"Noto Serif JP",serif;font-size:28px;color:var(--accent);line-height:1}
+.act-card h3{margin:8px 0 6px;font-size:19px}
+.act-card p{margin:0;color:var(--muted);font-size:16px;line-height:1.8}
+/* vision / future direction */
+.vision{margin-top:28px;border-top:2px solid var(--line);padding-top:22px;scroll-margin-top:76px}
+.vision-head{display:flex;align-items:baseline;gap:12px;margin-bottom:6px}
+.vision-head h3{font-family:"Noto Serif JP",serif;font-size:23px;margin:0;line-height:1.3;color:var(--indigo)}
+@media(prefers-color-scheme:dark){.vision-head h3{color:#dbe7ff}}
+.vision-head .en{font-size:12px;letter-spacing:.16em;font-weight:800;color:var(--accent);text-transform:uppercase}
+.vision-lead{color:var(--muted);margin:0 0 16px;max-width:44em}
+.vision-list{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.vision-item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.vision-item .vnum{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--indigo);color:#fff;font-family:"Noto Serif JP",serif;font-weight:900;font-size:17px;line-height:1}
+.vision-item h4{margin:10px 0 6px;font-size:18.5px;line-height:1.55}
+.vision-item p{margin:0 0 8px;color:var(--muted);font-size:16px;line-height:1.8}
+.vision-item p:last-child{margin-bottom:0}
+.vision-item.wide{grid-column:1 / -1}
+@media(max-width:760px){.vision-list{grid-template-columns:1fr}.vision-item.wide{grid-column:auto}}
+/* officers (roles only) */
+.officers{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px 18px}
+.officers-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.officers-head h3{margin:0;font-size:17px;line-height:1.4;color:var(--indigo)}
+@media(prefers-color-scheme:dark){.officers-head h3{color:#dbe7ff}}
+.officers-head .en{font-size:12px;letter-spacing:.16em;font-weight:800;color:var(--accent);text-transform:uppercase}
+.officers ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.officers li{font-size:15px;font-weight:700;background:var(--paper);border:1px solid var(--line);padding:9px 8px;border-radius:8px;color:var(--ink);text-align:center;line-height:1.5;display:flex;align-items:center;justify-content:center;min-height:44px}
+@media(max-width:760px){.officers ul{grid-template-columns:repeat(2,1fr)}.officers li{font-size:14.5px}}
+/* greeting */
+.greeting{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:28px;display:grid;grid-template-columns:380px 1fr;gap:28px;align-items:start}
+@media(max-width:900px){.greeting{grid-template-columns:300px 1fr;gap:22px;padding:24px}}
+.kaicho-photo{margin:0}
+.kaicho-photo img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:var(--paper)}
+.kaicho-photo figcaption{text-align:center;font-weight:700;font-size:17px;line-height:1.5;margin-top:12px;color:var(--ink)}
+.greeting h3{margin:0 0 4px;font-size:20px}
+.greeting .name{font-size:15px;color:var(--muted);margin-bottom:12px}
+.greeting .name b{color:var(--ink);font-size:18px}
+.greeting p{margin:0 0 12px}
+.greeting .sign-off{text-align:right;font-weight:700;margin-top:4px}
+/* presidents */
+.presidents{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.pres-card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.pres-card.current{border:2px solid var(--accent);box-shadow:0 0 0 3px var(--accent-bg)}
+.pres-top{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 16px 0}
+.pres-gen{font-family:"Noto Serif JP",serif;font-weight:900;font-size:15px;color:var(--indigo);letter-spacing:.06em}
+@media(prefers-color-scheme:dark){.pres-gen{color:#cfe0ff}}
+.pres-badge{font-size:12px;font-weight:900;background:var(--accent);color:#fff;padding:2px 9px;border-radius:999px;white-space:nowrap}
+.pres-body{padding:14px 16px 16px}
+.pres-name{font-family:"Noto Serif JP",serif;font-size:22px;font-weight:900;line-height:1.35;margin:0;color:var(--ink)}
+.pres-ruby{font-size:14px;color:var(--muted);margin:2px 0 12px}
+.pres-dl{margin:0;border-top:1px solid var(--line)}
+.pres-dl div{display:grid;grid-template-columns:86px 1fr;gap:8px;padding:7px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.6}
+.pres-dl dt{font-weight:800;color:var(--muted);white-space:nowrap}
+.pres-dl dd{margin:0;font-weight:700;color:var(--ink)}
+@media(max-width:900px){.presidents{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.presidents{grid-template-columns:1fr}}
+/* reports */
+.report{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:12px;display:grid;grid-template-columns:118px 1fr;gap:20px;scroll-margin-top:88px}
+@media(max-width:760px){.report{scroll-margin-top:132px}}
+.report .when{border-right:1px solid var(--line);padding-right:16px}
+.report .when .y{font-size:13px;color:var(--muted);font-weight:700}
+.report .when .d{font-family:"Noto Serif JP",serif;font-size:24px;font-weight:900;color:var(--indigo);line-height:1.3}
+@media(prefers-color-scheme:dark){.report .when .d{color:#cfe0ff}}
+.report .when .ongoing{font-size:15px;font-weight:800;color:var(--accent)}
+.report h3{margin:0 0 6px;font-size:19px;line-height:1.55}
+.report p{margin:0;color:var(--muted);font-size:16px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.facts span{font-size:13.5px;font-weight:700;background:var(--paper);border:1px solid var(--line);padding:3px 10px;border-radius:999px;color:var(--ink)}
+/* photos */
+.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.photo-slot{border:2px dashed #a9b7cc;border-radius:12px;background:var(--card);aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:16px;color:var(--muted)}
+.photo-slot .icon{font-size:28px}
+.photo-slot b{color:var(--ink);font-size:15.5px}
+.photo-slot span{font-size:13.5px;line-height:1.6}
+.photo-note{font-size:14px;color:var(--muted);margin-top:10px}
+/* sign language */
+.sign-wrap{display:flex;flex-direction:column;gap:14px}
+.sign-top{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.sign-img{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--card);position:relative;aspect-ratio:3/2;width:100%}
+.sign-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sign-side{display:grid;gap:14px}
+.sign-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.sign-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.sign-card h3{margin:0 0 4px;font-size:18px}
+.sign-card h4{margin:12px 0 2px;font-size:16.5px;line-height:1.5;color:var(--ink)}
+.sign-card h4:first-of-type{margin-top:8px}
+.sign-card p{margin:0;color:var(--muted);font-size:15.5px}
+@media(max-width:760px){.sign-top,.sign-cards{grid-template-columns:1fr}}
+/* sign language groups guide */
+.shuwa-guide{margin-top:28px;scroll-margin-top:76px}
+.shuwa-guide-head{display:flex;align-items:baseline;gap:12px;margin-bottom:6px}
+.shuwa-guide-head h3{font-family:"Noto Serif JP",serif;font-size:23px;margin:0;line-height:1.3;color:var(--indigo)}
+@media(prefers-color-scheme:dark){.shuwa-guide-head h3{color:#dbe7ff}}
+.shuwa-guide-head .en{font-size:12px;letter-spacing:.16em;font-weight:800;color:var(--accent);text-transform:uppercase}
+.shuwa-lead{color:var(--muted);margin:0 0 16px;max-width:44em}
+.shuwa-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.shuwa-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.shuwa-card h4{margin:0 0 12px;font-size:19px;line-height:1.5;color:var(--ink);border-bottom:2px solid var(--accent);padding-bottom:8px}
+.shuwa-card ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.shuwa-card li{font-size:15.5px;line-height:1.75;color:var(--ink)}
+.shuwa-card li .day{font-weight:800;color:var(--indigo);display:block;font-size:16px}
+@media(prefers-color-scheme:dark){.shuwa-card li .day{color:#cfe0ff}}
+.shuwa-card li .place{color:var(--muted);font-size:15px}
+.shuwa-card li .note{color:var(--muted);font-size:14.5px;font-weight:700}
+.shuwa-venue{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.shuwa-venue .addr{margin:0 0 6px;font-size:14.5px;line-height:1.7;color:var(--muted)}
+.shuwa-venue .addr b{color:var(--ink);font-weight:800}
+.shuwa-map-link{display:inline-flex;align-items:center;gap:6px;font-size:14.5px;font-weight:800;color:var(--indigo3);background:#e8eef7;padding:5px 12px;border-radius:999px;text-decoration:none;line-height:1.5}
+.shuwa-map-link:hover{text-decoration:underline;background:var(--accent-bg)}
+@media(prefers-color-scheme:dark){.shuwa-map-link{background:#24365e;color:#cfe0ff}}
+@media(max-width:760px){.shuwa-grid{grid-template-columns:1fr}}
+.shuwa-note{margin-top:14px;background:var(--accent-bg);border:1px solid var(--accent);border-radius:12px;padding:16px 20px;display:flex;gap:14px;align-items:flex-start}
+.shuwa-note .shuwa-note-label{flex:0 0 auto;font-size:13.5px;font-weight:900;color:#fff;background:var(--indigo);padding:3px 12px;border-radius:999px;line-height:1.6;letter-spacing:.06em}
+.shuwa-note p{margin:0;font-size:16px;line-height:1.85;color:var(--ink)}
+@media(max-width:560px){.shuwa-note{flex-direction:column;gap:8px;padding:14px 16px}}
+/* sign language day */
+.sign-day{margin-top:14px;background:var(--accent-bg);border:1px solid var(--accent);border-radius:12px;padding:20px 22px;display:grid;grid-template-columns:96px 1fr;gap:20px;align-items:start}
+.sign-day .day-badge{background:var(--indigo);color:#fff;border-radius:10px;text-align:center;padding:12px 6px;line-height:1.3}
+.sign-day .day-badge .md{font-family:"Noto Serif JP",serif;font-size:26px;font-weight:900;display:block}
+.sign-day .day-badge .lbl{font-size:13px;font-weight:700;opacity:.9}
+.sign-day h3{margin:0 0 6px;font-size:19px;line-height:1.5}
+.sign-day p{margin:0 0 8px;color:var(--muted);font-size:16px;line-height:1.85}
+.sign-day p:last-child{margin-bottom:0}
+@media(max-width:760px){.sign-day{grid-template-columns:1fr}.sign-day .day-badge{max-width:130px}}
+/* supported organizations */
+.support-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.support-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.support-card .sup-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.support-badge{font-size:12.5px;font-weight:900;background:var(--indigo);color:#fff;padding:3px 11px;border-radius:999px;line-height:1.6}
+.support-card .sup-date{font-size:14px;font-weight:700;color:var(--muted)}
+.support-card h3{margin:0 0 8px;font-size:19.5px;line-height:1.5;color:var(--ink)}
+.support-card .sup-event{margin:0 0 8px;font-size:16.5px;line-height:1.75;color:var(--ink)}
+.support-card .sup-event b{color:var(--indigo)}
+@media(prefers-color-scheme:dark){.support-card .sup-event b{color:#cfe0ff}}
+.support-card p{margin:0 0 10px;color:var(--muted);font-size:16px;line-height:1.8}
+.support-card p:last-child{margin-bottom:0}
+.support-card .sup-link{font-weight:800;font-size:15.5px}
+@media(max-width:760px){.support-grid{grid-template-columns:1fr}}
+/* schedule table */
+.sched{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.sched table{width:100%;border-collapse:collapse;font-size:16px}
+.sched th{background:var(--indigo);color:#fff;text-align:left;padding:12px 16px;font-size:15px}
+.sched td{padding:14px 16px;border-top:1px solid var(--line);vertical-align:top}
+.sched td.dt{font-weight:800;white-space:nowrap;color:var(--indigo)}
+@media(prefers-color-scheme:dark){.sched td.dt{color:#cfe0ff}}
+.sched tr.empty td{color:var(--muted)}
+/* event */
+.event-card{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--card);display:grid;grid-template-columns:220px 1fr}
+.event-card .thumb{background-image:url("assets/a003.webp");background-size:cover;min-height:150px}
+.event-card .body{padding:22px}
+.event-card h3{margin:0 0 6px;font-size:20px}
+.event-card p{margin:0;color:var(--muted)}
+/* event detail cards (tap to open / close) */
+.event-list{display:grid;gap:14px}
+.event-detail{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.ev-summary{display:block;padding:18px 24px;cursor:pointer;list-style:none;-webkit-tap-highlight-color:transparent}
+.ev-summary::-webkit-details-marker{display:none}
+.ev-summary:hover{background:var(--accent-bg)}
+.ev-summary:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.event-detail[open ] .ev-summary{border-bottom:1px solid var(--line)}
+.ev-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.ev-title-row{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:9px}
+.ev-speaker{display:block;margin-top:5px;font-size:14.5px;font-weight:700;color:var(--muted);line-height:1.6}
+.ev-toggle{display:inline-flex;align-items:center;gap:7px;flex:0 0 auto;font-size:13.5px;font-weight:800;color:var(--indigo3);background:#e8eef7;border-radius:999px;padding:5px 13px;white-space:nowrap;line-height:1.5}
+@media(prefers-color-scheme:dark){.ev-toggle{background:#24365e;color:#cfe0ff}}
+.ev-toggle-label::after{content:"詳細を開く"}
+.event-detail[open ] .ev-toggle-label::after{content:"閉じる"}
+.ev-arrow{width:9px;height:9px;border-right:2.5px solid currentColor;border-bottom:2.5px solid currentColor;transform:rotate(45deg) translate(-1px,-1px);transition:transform .2s ease}
+.event-detail[open ] .ev-arrow{transform:rotate(225deg) translate(-1px,-1px)}
+@media(prefers-reduced-motion:reduce){.ev-arrow{transition:none}}
+.ev-body{padding:20px 24px 22px}
+.event-detail .ev-date{display:inline-block;background:var(--indigo);color:#fff;font-weight:800;font-size:14.5px;padding:4px 12px;border-radius:999px;line-height:1.6}
+.event-detail .ev-role{display:inline-block;font-size:13px;font-weight:800;color:var(--indigo3);background:#e8eef7;padding:3px 10px;border-radius:999px;margin-left:6px;vertical-align:1px}
+@media(prefers-color-scheme:dark){.event-detail .ev-role{background:#24365e;color:#cfe0ff}}
+.event-detail h3{margin:0;font-size:21px;line-height:1.5;color:var(--ink)}
+.event-detail h3 ruby{font-size:21px}
+.event-detail .ev-lead{margin:0 0 16px;color:var(--muted);font-size:16.5px;line-height:1.85}
+.event-dl{margin:0;border-top:1px solid var(--line)}
+.event-dl div{display:grid;grid-template-columns:104px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.75}
+.event-dl dt{font-weight:800;color:var(--muted);white-space:nowrap}
+.event-dl dd{margin:0;color:var(--ink)}
+.event-dl dd a{word-break:break-all}
+@media(max-width:560px){.event-dl div{grid-template-columns:1fr;gap:2px;padding:9px 0}.ev-summary{padding:16px 18px}.ev-body{padding:16px 18px 18px}.ev-title-row{margin-top:8px}}
+/* flyers */
+.flyers{margin-top:18px;border-top:1px solid var(--line);padding-top:16px}
+.flyers h4{margin:0 0 4px;font-size:17px;line-height:1.5;color:var(--ink)}
+.flyers .flyer-note{margin:0 0 12px;font-size:14.5px;color:var(--muted);line-height:1.7}
+.flyer-grid,.photo-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.flyer-item,.photo-item{margin:0;min-width:0}
+.flyer-btn,.photo-btn{display:block;width:100%;aspect-ratio:4/3;padding:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--photo-bg);cursor:zoom-in}
+.flyer-btn img,.photo-btn img{width:100%;height:100%;object-fit:contain;display:block;background:var(--photo-bg)}
+.flyer-btn:focus-visible,.photo-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+/* tappable photos (lightweight display, full quality in lightbox) */
+.photo-tap{position:relative;cursor:zoom-in}
+.photo-tap::after{content:"タップで拡大";position:absolute;top:8px;right:8px;background:rgba(10,20,40,.74);color:#fff;font-size:12px;font-weight:700;line-height:1.5;padding:3px 9px;border-radius:999px;pointer-events:none;z-index:2}
+.photo-tap:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.lightbox-loading{color:#fff;font-weight:700;font-size:15px;margin-bottom:10px;text-align:center}
+.lightbox-loading[hidden]{display:none}
+.flyer-item figcaption,.photo-item figcaption{text-align:center;font-weight:800;font-size:15px;margin-top:8px;color:var(--ink)}
+@media(max-width:560px){.flyer-grid,.photo-grid{gap:10px}.flyer-item figcaption,.photo-item figcaption{font-size:14px}}
+/* lightbox */
+.lightbox{position:fixed;inset:0;z-index:60;background:rgba(8,14,28,.92);display:none;flex-direction:column;align-items:center;justify-content:center;padding:16px}
+.lightbox.open{display:flex}
+.lightbox img{max-width:100%;max-height:calc(100vh - 110px);width:auto;height:auto;object-fit:contain;border-radius:6px;background:#fff}
+.lightbox-cap{color:#fff;font-weight:700;font-size:15.5px;margin-top:12px;text-align:center;line-height:1.6}
+.lightbox-close{position:absolute;top:14px;right:14px;background:#fff;color:#16294d;border:none;border-radius:999px;font-weight:900;font-size:16px;padding:10px 18px;cursor:pointer}
+.lightbox-close:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+/* video (poster shown first; the file loads only when tapped) */
+.video-figure{margin:0 auto;max-width:320px}
+.video-facade{position:relative;display:block;width:100%;aspect-ratio:9/16;padding:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#000;cursor:pointer}
+.video-facade img{width:100%;height:100%;object-fit:cover;display:block}
+.video-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.video-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:rgba(8,16,34,.8);color:#fff;font-weight:800;font-size:16px;line-height:1.5;padding:12px 22px;border-radius:999px;white-space:nowrap}
+.video-figure video{display:block;width:100%;aspect-ratio:9/16;border-radius:10px;background:#000}
+/* membership fees */
+.membership{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:14px}
+.membership-head{padding:20px 22px 0}
+.membership-head h3{margin:0;font-family:"Noto Serif JP",serif;font-size:21px;line-height:1.4;color:var(--indigo)}
+@media(prefers-color-scheme:dark){.membership-head h3{color:#dbe7ff}}
+.fee-table{width:100%;border-collapse:collapse;font-size:16.5px;margin-top:14px}
+.fee-table th{background:var(--indigo);color:#fff;text-align:left;padding:10px 22px;font-size:15px}
+.fee-table th:last-child{text-align:right}
+.fee-table td{padding:13px 22px;border-top:1px solid var(--line);vertical-align:top}
+.fee-table td.fee{text-align:right;font-weight:800;white-space:nowrap;color:var(--indigo)}
+@media(prefers-color-scheme:dark){.fee-table td.fee{color:#cfe0ff}}
+.conditions{padding:18px 22px 22px;border-top:1px solid var(--line)}
+.conditions h4{margin:0 0 8px;font-size:17px;line-height:1.5}
+.conditions p{margin:0 0 6px;color:var(--muted);font-size:16px;line-height:1.8}
+.conditions p:last-child{margin-bottom:0}
+/* supporter callout */
+.supporter{margin:20px 22px 0;background:var(--indigo);color:#fff;border-radius:10px;padding:24px 24px 22px;border:2px solid var(--accent)}
+.supporter h4{margin:0 0 12px;font-family:"Noto Serif JP",serif;font-size:22px;line-height:1.5;color:#fff}
+.supporter>p{margin:0 0 16px;font-size:16.5px;line-height:1.9;color:#e6ecf5}
+.supporter-merits{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:8px;padding:14px 16px 12px;margin:0 0 14px}
+.supporter-merits h5{margin:0 0 8px;font-size:16px;color:#f0c26a;letter-spacing:.02em}
+.supporter-merits ul{margin:0;padding:0;list-style:none}
+.supporter-merits li{position:relative;padding-left:22px;margin:0 0 6px;font-size:16px;line-height:1.75;font-weight:700}
+.supporter-merits li:last-child{margin-bottom:0}
+.supporter-merits li::before{content:"✓";position:absolute;left:0;top:0;color:#f0c26a;font-weight:900}
+.supporter .supporter-condition{margin:0 0 12px;background:#fff;color:var(--indigo);font-weight:800;font-size:16.5px;line-height:1.75;padding:12px 14px;border-radius:8px}
+.supporter .supporter-fee{margin:0;font-size:17px;line-height:1.7;color:#fff}
+.supporter .supporter-fee strong{font-size:19px;color:#f0c26a}
+@media(max-width:560px){.supporter{margin:16px 14px 0;padding:20px 18px 18px}.supporter h4{font-size:20px}}
+/* recruit */
+.recruit{background:var(--accent-bg);border-top:1px solid var(--line);padding:20px 22px 22px}
+.recruit h4{margin:0 0 8px;font-size:19px;line-height:1.5;color:var(--indigo)}
+@media(prefers-color-scheme:dark){.recruit h4{color:#f0c26a}}
+.recruit p{margin:0;color:var(--ink);font-size:16.5px;line-height:1.85}
+/* contact */
+.contact{background:var(--indigo);color:#fff;border-radius:14px;padding:28px;margin-bottom:10px}
+.contact h2{font-family:"Noto Serif JP",serif;margin:0 0 8px;font-size:24px;color:#fff}
+.contact .intro{margin:0 0 20px;color:#dbe4f2;max-width:44em}
+.office{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:20px 22px;margin-bottom:18px}
+.office h3{margin:0 0 10px;font-size:18px;color:#fff}
+.office-dl{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.office-dl div{display:grid;grid-template-columns:76px 1fr;gap:10px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.18);font-size:16px;line-height:1.6}
+.office-dl div.wide{grid-column:1 / -1}
+.office-dl dt{font-weight:800;color:#f0c26a;white-space:nowrap}
+.office-dl dd{margin:0;font-weight:700;color:#fff;word-break:break-all}
+.office-dl dd a{color:#fff;text-decoration:underline}
+@media(max-width:760px){.office-dl{grid-template-columns:1fr}.office-dl div.wide{grid-column:auto}}
+.sns h3{margin:0 0 6px;font-size:18px;color:#fff}
+.sns p{margin:0 0 12px;color:#dbe4f2;font-size:16px}
+.sns-list{display:flex;flex-wrap:wrap;gap:8px}
+.sns-list span{font-size:14.5px;font-weight:800;background:#fff;color:var(--indigo);padding:5px 13px;border-radius:999px}
+.sns-list a{font-size:14.5px;font-weight:800;background:#fff;color:var(--indigo);padding:5px 13px;border-radius:999px;text-decoration:none}
+.sns-list a:hover{background:var(--accent-bg);text-decoration:underline}
+footer{margin-top:36px;border-top:1px solid var(--line);padding:22px 0 34px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:760px){
+  body{font-size:17px}
+  .topbar .wrap{flex-direction:column;align-items:flex-start;gap:6px}
+  .topbar .org{white-space:nowrap;font-size:17px}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-text{padding:28px 0 24px}
+  .hero h1{font-size:34px}
+  .hero-title-row{gap:12px}
+  .hero-logo{width:68px;height:68px}
+  .topbar .org-logo{width:40px;height:40px}
+  .hero-img{min-height:210px;order:3}
+  .hero-img{margin:0 -20px}
+  .hero-sign{order:2;width:168px;aspect-ratio:432/1245;margin:2px auto 24px}
+  .grid2,.sign-wrap{grid-template-columns:1fr}
+  .greeting{grid-template-columns:1fr}
+  .greeting{padding:22px}
+  .kaicho-photo{max-width:520px;width:100%;margin:0 auto}
+  .report{grid-template-columns:1fr;gap:8px}
+  .report .when{border-right:none;border-bottom:1px solid var(--line);padding:0 0 8px;display:flex;gap:10px;align-items:baseline}
+  .photos{grid-template-columns:1fr}
+  .event-card{grid-template-columns:1fr}
+  .event-card .thumb{min-height:90px}
+  .contact{grid-template-columns:1fr}
+  .sched td.dt{white-space:normal}
+  .news a.row{flex-direction:column;gap:8px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="org"><img class="org-logo" src="assets/a004.png" alt="久留米市ろうあ協会のロゴマーク"><span>久留米市ろうあ協会</span></div>
+    <div class="y10">昭和50年（1975年）発足・51年目（2026年）・福岡県久留米市</div>
+  </div>
+</div>
+<nav class="main" aria-label="メインメニュー">
+  <div class="wrap">
+    <a href="#greeting">会長の挨拶</a>
+    <a href="#event">今後のイベント紹介</a>
+    <a href="#about">協会について</a>
+    <a href="#vision">団体方針</a>
+    <a href="#presidents">歴代会長</a>
+    <a href="#activities">活動の様子</a>
+    <a href="#sign">手話への理解を広げる</a>
+    <a href="#shuwa-guide">手話の会 例会</a>
+    <a href="#press">新聞記事一覧</a>
+    <a href="#past-event">過去のイベント紹介</a>
+    <a href="#support">後援団体紹介</a>
+    <a href="#contact">お問い合わせ・入会</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <span class="hero-kicker">✋ 手話は言語です</span>
+      <div class="hero-title-row"><img class="hero-logo" src="assets/a004.png" alt="久留米市ろうあ協会のロゴマーク"><h1><small>KURUME CITY DEAF ASSOCIATION</small>久留米市<br>ろうあ協会</h1></div>
+      <p class="lead">聞こえない人と聞こえる人が、共に暮らしやすい久留米市を目指して活動しています。手話の普及、防災、行政との対話など、地域に根ざした取り組みを続けています。</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#event">今後のイベント紹介を見る</a>
+        <a class="btn btn-ghost" href="#activities">活動の様子を見る</a>
+      </div>
+    </div>
+    <figure class="hero-sign photo-tap" data-full="assets/a005.jpg" data-cap="協会の木製看板" tabindex="0" role="button" aria-label="協会の木製看板の写真を高画質で拡大表示">
+      <img src="assets/a006.jpg" alt="「久留米市ろうあ協会」と彫られた木製の看板">
+      <figcaption>協会の木製看板</figcaption>
+    </figure>
+    <figure class="hero-img photo-tap" style="margin:0" data-full="assets/a007.jpg" data-cap="筑後川の夕景" tabindex="0" role="button" aria-label="筑後川の夕景の写真を高画質で拡大表示">
+      <img src="assets/a008.jpg" alt="夕焼けに染まる筑後川と、土手に集う人々のシルエット">
+      <figcaption>筑後川の夕景</figcaption>
+    </figure>
+  </div>
+</header>
+<div class="kasuri-strip" aria-hidden="true"></div>
+
+<main class="wrap">
+
+  <!-- 会長の挨拶 -->
+  <section id="greeting" aria-labelledby="greeting-h">
+    <div class="sec-head"><h2 id="greeting-h">会長の挨拶</h2><span class="en">Message</span></div>
+    <div class="greeting">
+      <figure class="kaicho-photo">
+        <img src="assets/a009.jpg" alt="久留米市ろうあ協会 会長 瀧本大介の顔写真">
+        <figcaption>会長 瀧本大介</figcaption>
+      </figure>
+      <div>
+        <h3>共に暮らしやすい久留米を、みなさんと一緒に</h3>
+        <p class="name">久留米市ろうあ協会 会長　<b>瀧本 大介</b>（2026年4月就任）</p>
+        <p>久留米市ろうあ協会のホームページをご覧いただき、ありがとうございます。</p>
+        <p>私たちは、聞こえない人と聞こえる人が共に暮らしやすい久留米市を目指して活動しています。手話への理解が広がり、災害のときにも情報がきちんと届く——そんな当たり前の暮らしを、地域のみなさんと一緒に作っていきたいと考えています。</p>
+        <p>活動に興味のある方は、どうぞお気軽にお声かけください。</p>
+        <p class="sign-off">久留米市ろうあ協会会長　瀧本大介</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最新情報 -->
+  <section aria-labelledby="news-h">
+    <div class="sec-head"><h2 id="news-h">最新情報</h2><span class="en">News</span></div>
+    <div class="news">
+      <a class="row" href="#news-mokurin">
+        <div class="date">11/15<small>2026年</small></div>
+        <div>
+          <h3>講演会「ろう勤王僧 宇都宮黙霖」を開きました<span class="tag">活動報告</span></h3>
+          <p>久留米市福祉会館で講演会を開きました。講師は呉ろうあ協会会長の松岡雅之氏、参加者は41人でした。</p>
+        </div>
+        <span class="news-arrow" aria-hidden="true">›</span>
+      </a>
+      <a class="row" href="#news-sos">
+        <div class="date">11月<small>2026年</small></div>
+        <div>
+          <h3>SOSカードが新聞に取り上げられました<span class="tag">活動報告</span></h3>
+          <p>日本聴力障害新聞と西日本新聞で、救急現場の意思疎通を助ける『SOSカード（指さしボード）』が大きく取り上げられました。</p>
+        </div>
+        <span class="news-arrow" aria-hidden="true">›</span>
+      </a>
+      <a class="row" href="#news-polepole">
+        <div class="date">11/1<small>2026年</small></div>
+        <div>
+          <h3>ポレポレ祭りに参加しました<span class="tag">活動報告</span></h3>
+          <p>ポレポレ祭りに参加しました。</p>
+        </div>
+        <span class="news-arrow" aria-hidden="true">›</span>
+      </a>
+      <a class="row" href="#news-bousai">
+        <div class="date">10月<small>2026年</small></div>
+        <div>
+          <h3>防災士に2名が合格しました<span class="tag">活動報告</span></h3>
+          <p>防災士の試験に、会長を含む会員2名が合格しました。</p>
+        </div>
+        <span class="news-arrow" aria-hidden="true">›</span>
+      </a>
+      <a class="row" href="#news-shuwa-day">
+        <div class="date">9/23<small>2026年</small></div>
+        <div>
+          <h3>手話の日イベントを開きました<span class="tag">活動報告</span></h3>
+          <p>ゆめタウン久留米で、手話の会と協力して手話の日イベントを開きました。</p>
+        </div>
+        <span class="news-arrow" aria-hidden="true">›</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- 今後のイベント紹介 -->
+  <section id="event" aria-labelledby="event-h">
+    <div class="sec-head"><h2 id="event-h">今後のイベント紹介</h2><span class="en">Events</span></div>
+    <p class="sec-lead">気になるイベントをタップすると、詳しい情報やチラシが開きます。もう一度タップすると閉じます。</p>
+    <div class="event-list">
+
+      <details class="event-detail">
+        <summary class="ev-summary">
+          <span class="ev-meta"><span class="ev-date">2027年1月10日（日）13:00〜（開場12:30〜）</span><span class="ev-role">主管：久留米市ろうあ協会</span></span>
+          <span class="ev-title-row"><h3>第60回 福岡県ろうあ者成人講座</h3><span class="ev-toggle" aria-hidden="true"><span class="ev-toggle-label"></span><span class="ev-arrow"></span></span></span>
+        </summary>
+        <div class="ev-body">
+        <p class="ev-lead">新成人を迎える若い仲間をみんなでお祝いし、希望に満ちた門出となるように応援しよう。</p>
+        <dl class="event-dl">
+          <div><dt>日時</dt><dd>2027年1月10日（日）13:00〜（開場12:30〜）<br>式典 13:00〜13:30／アトラクション 13:45〜15:00</dd></div>
+          <div><dt>場所</dt><dd>えーるピア久留米 ホール（久留米市諏訪野町1830-6）<br>西鉄久留米駅から徒歩約10分／バス「税務署前」下車 徒歩約5分<br>駐車場あり（有料・障害者手帳をお持ちの方は無料）</dd></div>
+          <div><dt>参加費</dt><dd>新成人 無料／保護者・一般 1,000円</dd></div>
+          <div><dt>情報保障</dt><dd>手話通訳・要約筆記あり</dd></div>
+          <div><dt>主催</dt><dd>社会福祉法人 福岡県聴覚障害者協会</dd></div>
+          <div><dt>主管</dt><dd>久留米市ろうあ協会</dd></div>
+          <div><dt>問い合わせ</dt><dd>久留米市ろうあ協会<br>メール：<a href="mailto:kurume.roukyo@gmail.com">kurume.roukyo@gmail.com</a><br>FAX：0942-70-4063<br>SMS：070-4171-1333<br>LINE ID：kurumeroua</dd></div>
+        </dl>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid">
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a010.jpg" data-cap="第60回 福岡県ろうあ者成人講座 チラシ" aria-label="第60回 福岡県ろうあ者成人講座のチラシを拡大表示">
+                <img src="assets/a011.jpg" alt="第60回福岡県ろうあ者成人講座の案内チラシ。2027年1月10日（日）13:00〜（開場12:30〜）、えーるピア久留米 ホール、参加費は新成人無料・保護者・一般1,000円、式典13:00〜13:30とアトラクション13:45〜15:00、手話通訳・要約筆記ありと書かれています" loading="lazy">
+              </button>
+              <figcaption>案内チラシ</figcaption>
+            </figure>
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a012.jpg" data-cap="第60回 福岡県ろうあ者成人講座 一般参加申込チラシ" aria-label="第60回 福岡県ろうあ者成人講座の一般参加申込チラシを拡大表示">
+                <img src="assets/a013.jpg" alt="第60回福岡県ろうあ者成人講座の一般参加申込チラシ。晴れ着とスーツ姿の新成人4人が手話で話す写真が載り、2027年1月10日（日）13:00〜15:00（開場12:30）、会場はえーるピア久留米 視聴覚ホール（久留米市諏訪野町1830-6）、プログラムは式典13:00〜13:30とアトラクション13:45〜15:00、料金は新成人無料・一般参加1,000円、一般参加申込受付中でQRコードから申し込めると書かれています" loading="lazy">
+              </button>
+              <figcaption>一般参加申込チラシ</figcaption>
+            </figure>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="event-detail">
+        <summary class="ev-summary">
+          <span class="ev-meta"><span class="ev-date">2027年2月20日（土）11:00〜15:00</span><span class="ev-role">主催：久留米市ろうあ協会</span></span>
+          <span class="ev-title-row"><h3>手話体験ワークショップ「手話で話そう！」</h3><span class="ev-toggle" aria-hidden="true"><span class="ev-toggle-label"></span><span class="ev-arrow"></span></span></span>
+          <span class="ev-speaker">参加無料・申込不要／子どもから大人まで・親子参加歓迎</span>
+        </summary>
+        <div class="ev-body">
+        <p class="ev-lead">「こんにちは」「ありがとう」を手話で伝えてみよう！コンビニの店員さんや交番のおまわりさんになってみる体験型ワークショップです。聴こえない人に出会ったとき、まずは手話でチャレンジしてみよう。みんな笑顔でチャレンジ！はじめてでもだいじょうぶ、みんなで楽しく体験しましょう。</p>
+        <dl class="event-dl">
+          <div><dt>日時</dt><dd>2027年2月20日（土）11:00〜15:00</dd></div>
+          <div><dt>場所</dt><dd>えーるピア久留米（2階ギャラリーほか）<br>久留米市諏訪野町1830-6</dd></div>
+          <div><dt>対象</dt><dd>子どもから大人まで（親子参加歓迎）</dd></div>
+          <div><dt>体験内容</dt><dd>手話体験／缶バッジ作り／展示コーナー／その他お楽しみ企画</dd></div>
+          <div><dt>参加費</dt><dd>無料（申込不要）</dd></div>
+          <div><dt>主催</dt><dd>久留米市ろうあ協会</dd></div>
+          <div><dt>共催</dt><dd>久留米市</dd></div>
+          <div><dt>協力</dt><dd>久留米手話の会・北野手話の会</dd></div>
+          <div><dt>備考</dt><dd>久留米市市民活動・絆づくり推進事業費補助金活用事業</dd></div>
+        </dl>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid">
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a014.jpg" data-cap="手話体験ワークショップ「手話で話そう！」 チラシ" aria-label="手話体験ワークショップ「手話で話そう！」のチラシを拡大表示">
+                <img src="assets/a015.jpg" alt="手話体験ワークショップ「手話で話そう！」の案内チラシ。2027年2月20日（土）11:00〜15:00、会場はえーるピア久留米（2階ギャラリーほか）、対象は子どもから大人まで親子参加歓迎、体験内容は手話体験・缶バッジ作り・展示コーナー・その他お楽しみ企画、参加無料・申込不要と書かれています" loading="lazy">
+              </button>
+              <figcaption>案内チラシ</figcaption>
+            </figure>
+          </div>
+        </div>
+        </div>
+      </details>
+
+    </div>
+  </section>
+
+  <!-- 協会について -->
+  <section id="about" aria-labelledby="about-h">
+    <div class="sec-head"><h2 id="about-h">協会について</h2><span class="en">About</span></div>
+    <p class="sec-lead">久留米市ろうあ協会は、聞こえない人と聞こえる人が共に暮らしやすい久留米市を目指す団体です。昭和50年（1975年）の発足から、2026年で51年目を迎えました。</p>
+    <div class="grid2">
+      <div class="act-card"><div class="num">01</div><h3>講演会・啓発活動</h3><p>協会主催の講演会を開き、聞こえないことへの理解を地域に広げる啓発活動を行っています。</p></div>
+      <div class="act-card"><div class="num">02</div><h3>行政との意見交換</h3><p>久留米市長との懇談会などを通じて、暮らしの中の困りごとや要望を行政に届けています。</p></div>
+      <div class="act-card"><div class="num">03</div><h3>防災の取り組み</h3><p>災害時に聞こえない人が取り残されないよう、避難の仕組みづくりに取り組んでいます。</p></div>
+      <div class="act-card"><div class="num">04</div><h3>手話の普及</h3><p>手話が言語であることへの理解と、手話言語条例への働きかけなど、手話の普及を進めています。</p></div>
+    </div>
+
+    <div class="vision" id="vision">
+      <div class="vision-head"><h3>団体方針</h3><span class="en">Future Direction</span></div>
+      <div class="vision-list">
+        <article class="vision-item">
+          <span class="vnum">1</span>
+          <h4>手話が「ことば」として当たり前になる社会を目指して</h4>
+          <p>手話言語法や、手話に関する条例（手話言語条例）ができるように、少しずつ前に進んでいきましょう。</p>
+        </article>
+        <article class="vision-item">
+          <span class="vnum">2</span>
+          <h4>手話通訳者が安心して働ける環境づくり</h4>
+          <p>手話通訳者の育成や配置・派遣の制度をもっとよくし、通訳者が安心して働けるようにしましょう。</p>
+        </article>
+        <article class="vision-item">
+          <span class="vnum">3</span>
+          <h4>災害や緊急時にも「見えない」不安をなくす</h4>
+          <p>地震や台風などのとき、聴こえない人にすぐに情報が届き、安全を確認できるしくみを整えていきましょう。</p>
+        </article>
+        <article class="vision-item">
+          <span class="vnum">4</span>
+          <h4>情報を「見える化」して、正しくわかりやすく伝わるしくみへ</h4>
+          <p>誰にでもわかるように、数字や図を使って、必要な情報がすぐに、正しく伝わるしくみをつくっていきましょう。</p>
+        </article>
+        <article class="vision-item">
+          <span class="vnum">5</span>
+          <h4>若い力を育てて、仲間をふやそう！</h4>
+          <p>若い世代の参加を大切にしながら、行動力ある人材を育て、会員どうしの交流と協力をもっと深めていきましょう。</p>
+        </article>
+        <article class="vision-item">
+          <span class="vnum">6</span>
+          <h4>高齢化社会に対応した生活環境の整備</h4>
+          <p>今後さらに進行する高齢化社会に対応し、高齢のろう者を含めた誰もが安心して暮らせる環境づくりを目指します。</p>
+          <p>地域との連携を強化し、情報保障・福祉制度の周知・日常生活支援など、多角的な取り組みを推進してまいります。</p>
+        </article>
+        <article class="vision-item wide">
+          <span class="vnum">7</span>
+          <h4>賛助会員の拡充による協会基盤の強化</h4>
+          <p>活動の安定的な運営と更なる発展のため、賛助会員の拡充に努めます。</p>
+          <p>広報活動や各種イベントを通じて、協会の目的と意義を広く伝え、地域社会とのつながりを深めながら賛同者を増やしていきます。</p>
+        </article>
+      </div>
+    </div>
+
+    <div class="officers" aria-labelledby="officers-h">
+      <div class="officers-head"><h3 id="officers-h">役員体制</h3><span class="en">Officers</span></div>
+      <ul>
+        <li>会長</li>
+        <li>副会長</li>
+        <li>事務局長</li>
+        <li>会計</li>
+        <li>広報</li>
+        <li>企画</li>
+        <li>手話対策</li>
+        <li>手話養成講座講師団</li>
+        <li>推薦老人部</li>
+        <li>監事</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 歴代会長 -->
+  <section id="presidents" aria-labelledby="pres-h">
+    <div class="sec-head"><h2 id="pres-h">歴代会長</h2><span class="en">Past Presidents</span></div>
+    <p class="sec-lead">久留米市ろうあ協会の歴代会長をご紹介します。初代から第21代（現会長）まで、協会の歩みを支えてきた会長の一覧です。</p>
+    <div class="presidents">
+
+      <article class="pres-card">
+        <div class="pres-top"><span class="pres-gen">初代</span></div>
+        <div class="pres-body">
+          <h3 class="pres-name">阿南 義治</h3>
+          <dl class="pres-dl">
+            <div><dt>在任期間</dt><dd>昭和50年～昭和52年度</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="pres-card">
+        <div class="pres-top"><span class="pres-gen">第2～3代</span></div>
+        <div class="pres-body">
+          <h3 class="pres-name">斉藤 宗利</h3>
+          <dl class="pres-dl">
+            <div><dt>在任期間</dt><dd>昭和53年～昭和56年度</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="pres-card">
+        <div class="pres-top"><span class="pres-gen">第4代</span></div>
+        <div class="pres-body">
+          <h3 class="pres-name">馬場 良人</h3>
+          <dl class="pres-dl">
+            <div><dt>在任期間</dt><dd>昭和57年～昭和58年度</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="pres-card">
+        <div class="pres-top"><span class="pres-gen">第5～6代</span></div>
+        <div class="pres-body">
+          <h3 class="pres-name">田中 靖一郎</h3>
+          <dl class="pres-dl">
+            <div><dt>在任期間</dt><dd>昭和59年～昭和62年度</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="pres-card">
+        <div class="pres-top"><span class="pres-gen">第7～8代</span></div>
+        <div class="pres-body">
+          <h3 class="pres-name">森田 誠</h3>
+          <dl class="pres-dl">
+            <div><dt>在任期間</dt><dd>昭和63年～平成5年度</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="pres-card">
+        <div class="pres-top"><span class="pres-gen">第9～15代</span></div>
+        <div class="pres-body">
+          <h3 class="pres-name">山本 由紀子</h3>
+          <dl class="pres-dl">
+            <div><dt>在任期間</dt><dd>平成6年～平成26年度</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="pres-card">
+        <div class="pres-top"><span class="pres-gen">第16代</span></div>
+        <div class="pres-body">
+          <h3 class="pres-name">秋山 辰男</h3>
+          <dl class="pres-dl">
+            <div><dt>在任期間</dt><dd>平成27年～平成29年度</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="pres-card">
+        <div class="pres-top"><span class="pres-gen">第17～20代</span></div>
+        <div class="pres-body">
+          <h3 class="pres-name">高山 峰幸</h3>
+          <dl class="pres-dl">
+            <div><dt>在任期間</dt><dd>平成30年～令和8年3月</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="pres-card current">
+        <div class="pres-top"><span class="pres-gen">第21代</span><span class="pres-badge">現会長</span></div>
+        <div class="pres-body">
+          <h3 class="pres-name">瀧本 大介</h3>
+          <dl class="pres-dl">
+            <div><dt>在任期間</dt><dd>令和8年4月～現職</dd></div>
+          </dl>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- 活動の様子 -->
+  <section id="activities" aria-labelledby="act-h">
+    <div class="sec-head"><h2 id="act-h">活動の様子</h2><span class="en">Activities</span></div>
+    <p class="sec-lead">これまでの主な活動をご紹介します。</p>
+
+    <article class="report" id="news-mokurin">
+      <div class="when"><div class="y">2026年</div><div class="d">11月15日</div></div>
+      <div>
+        <h3>講演会「ろう勤王僧 宇都宮黙霖」</h3>
+        <p>2026年11月15日（日）、久留米市福祉会館で講演会「ろう勤王僧 宇都宮黙霖」を開きました。講師は呉ろうあ協会会長の松岡雅之氏です。参加者は41人で、質疑応答も行われました。著書『黙霖』『黙霖Ⅱ』の販売も好評でした。</p>
+        <div class="flyers">
+          <h4>写真</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。※写真はモザイク処理済みです。</p>
+          <div class="flyer-grid photo-grid">
+            <figure class="flyer-item photo-item">
+              <button type="button" class="flyer-btn photo-btn" data-full="assets/a016.jpg" data-cap="講演会「ろう勤王僧 宇都宮黙霖」の様子" aria-label="講演会「ろう勤王僧 宇都宮黙霖」の様子の写真を拡大表示">
+                <img src="assets/a017.jpg" alt="久留米市福祉会館で開かれた講演会「ろう勤王僧 宇都宮黙霖」の様子。机が並ぶ会場で、著書を手にした講師の松岡雅之氏らと参加者たちが並んで写る集合写真。参加者の顔にはモザイクがかかっています" loading="lazy">
+              </button>
+              <figcaption>講演会の様子</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="report" id="news-sos">
+      <div class="when"><div class="y">日本聴力障害新聞</div><div class="d">第923号</div></div>
+      <div>
+        <h3>日本聴力障害新聞に「SOSカード」の記事</h3>
+        <p>日本聴力障害新聞（第923号）で、救急時の意思疎通を支える「SOSカード」が大きく取り上げられました。記事では、今年3月に久留米市内で起きた交通事故で、聞こえない男性が救急搬送されたときの事例も紹介されています。緊急のときに、聞こえない人が自分の状態を伝えられる仕組みはとても大切です。協会でも、防災・災害時の情報保障に引き続き取り組んでいきます。西日本新聞（2026年9月9日付）でも、『救急の日』にあわせて救急現場での意思疎通と指さしボードの活用が取り上げられました。</p>
+        <div class="flyers">
+          <h4>写真</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid photo-grid">
+            <figure class="flyer-item photo-item">
+              <button type="button" class="flyer-btn photo-btn" data-full="assets/a018.jpg" data-cap="日本聴力障害新聞 第923号" aria-label="日本聴力障害新聞 第923号の写真を拡大表示">
+                <img src="assets/a019.jpg" alt="日本聴力障害新聞 第923号の紙面。見出し「救急時の意思疎通を支える SOSカード」と、SOSハンドブックのイラスト、春日・大野城・那珂川消防署の救急隊が使用するSOSカードの写真が載っています" loading="lazy">
+              </button>
+              <figcaption>日本聴力障害新聞 第923号</figcaption>
+            </figure>
+            <figure class="flyer-item photo-item">
+              <button type="button" class="flyer-btn photo-btn" data-full="assets/a020.jpg" data-cap="西日本新聞（2026年9月9日付）" aria-label="西日本新聞（2026年9月9日付）の写真を拡大表示">
+                <img src="assets/a021.jpg" alt="西日本新聞2026年9月9日付の紙面。見出し『救急時 指さしボード活用を』と、久留米広域消防本部に配備されているSOSカード（指さしボード）の写真が載っています" loading="lazy">
+              </button>
+              <figcaption>西日本新聞（2026年9月9日付）</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="report" id="news-polepole">
+      <div class="when"><div class="y">2026年</div><div class="d">11月1日</div></div>
+      <div>
+        <h3>ポレポレ祭りに参加</h3>
+        <p>出会いの場ポレポレで開かれた『第25回ポレポレ祭り』で、午前は手話指導、午後は盲ろう者体験をそれぞれ実施しました。</p>
+        <div class="flyers">
+          <h4>写真</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。※写真は、会長以外の参加者の顔にモザイクをかけています。</p>
+          <div class="flyer-grid photo-grid">
+            <figure class="flyer-item photo-item">
+              <button type="button" class="flyer-btn photo-btn" data-full="assets/a022.jpg" data-cap="手話指導の様子" aria-label="手話指導の様子を拡大表示">
+                <img src="assets/a023.jpg" alt="ポレポレ祭りで、緑のシャツを着た講師が子どもたちに手話を教えている様子。会長以外の参加者の顔にはモザイクがかかっています" loading="lazy">
+              </button>
+              <figcaption>手話指導の様子</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="report">
+      <div class="when"><div class="y">2026年</div><div class="d">10月25日</div></div>
+      <div>
+        <h3>10月25日 文化祭で手話指導</h3>
+        <p>えーるピア久留米で開かれた文化祭で、手話指導を行いました。</p>
+        <div class="flyers">
+          <h4>写真</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。※写真は、参加者の顔にモザイクをかけています。</p>
+          <div class="flyer-grid photo-grid">
+            <figure class="flyer-item photo-item">
+              <button type="button" class="flyer-btn photo-btn" data-full="assets/a024.jpg" data-cap="手話指導の様子" aria-label="手話指導の様子を拡大表示">
+                <img src="assets/a025.jpg" alt="文化祭のミニ手話教室で、講師が椅子に座った参加者たちの前で手話を教えている様子。壁には指文字や手話表現のポスターが貼られています。参加者の顔にはモザイクがかかっています" loading="lazy">
+              </button>
+              <figcaption>手話指導の様子</figcaption>
+            </figure>
+            <figure class="flyer-item photo-item">
+              <button type="button" class="flyer-btn photo-btn" data-full="assets/a026.jpg" data-cap="ミニ手話教室の入口看板" aria-label="ミニ手話教室の入口看板を拡大表示">
+                <img src="assets/a027.jpg" alt="『ミニ手話教室 206学習室 入口』と書かれた案内看板。手話をする子どものイラストと、えーるピア久留米生涯学習センター・久留米手話の会の名前が書かれています" loading="lazy">
+              </button>
+              <figcaption>ミニ手話教室の入口看板</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="report">
+      <div class="when"><div class="y">2026年</div><div class="d">9月30日〜10月28日</div></div>
+      <div>
+        <h3>城島で手話入門教室（全5回）</h3>
+        <p>久留米市城島総合文化センターで、手話入門教室の手話指導を行いました。9月30日、10月7日、14日、21日、28日の全5回、各回19時30分から21時までです。</p>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid photo-grid">
+            <figure class="flyer-item photo-item">
+              <button type="button" class="flyer-btn photo-btn" data-full="assets/a028.png" data-cap="手話入門教室のチラシ" aria-label="手話入門教室のチラシを拡大表示">
+                <img src="assets/a029.jpg" alt="手話入門教室の案内。簡単なあいさつや自己紹介の手話表現を学べる全5回の連続講座で、第1回9月30日（水）開講式・あいさつの表現、第2回10月7日（水）名前や指文字の表現、第3回10月14日（水）家族と数の表現、第4回10月21日（水）趣味と一週間の表現、第5回10月28日（水）まとめ・閉講式。各回19時30分から21時まで、会場は城島総合文化センター研修室2、定員20人（先着順）、参加無料と書かれています" loading="lazy">
+              </button>
+              <figcaption>手話入門教室のチラシ</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="report" id="news-bousai">
+      <div class="when"><div class="y">2026年</div><div class="d">10月</div></div>
+      <div>
+        <h3>防災士に2名が合格</h3>
+        <p>防災士の試験に、会長を含む会員2名が合格しました。災害時の情報保障や支援の取り組みに活かしていきます。</p>
+      </div>
+    </article>
+
+    <article class="report">
+      <div class="when"><div class="y">2026年</div><div class="d">4月18日〜10月17日</div></div>
+      <div>
+        <h3>フォローアップ講座</h3>
+        <p>フォローアップ講座は、1年間かけて月1回開く講座です。4月18日、5月16日、6月20日、7月18日、8月15日、9月19日、10月17日に開催しました。</p>
+      </div>
+    </article>
+
+    <article class="report">
+      <div class="when"><div class="y">2026年</div><div class="d">10月3日・4日</div></div>
+      <div>
+        <h3>10月3日・4日 フォーラム</h3>
+        <p>10月3日・4日、えーるピア久留米でフォーラムが開かれ、つつじ工房が参加しました。</p>
+        <div class="flyers">
+          <h4>写真</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid photo-grid">
+            <figure class="flyer-item photo-item">
+              <button type="button" class="flyer-btn photo-btn" data-full="assets/a030.jpg" data-cap="つつじ工房の販売ブース" aria-label="つつじ工房の販売ブースの写真を拡大表示">
+                <img src="assets/a031.jpg" alt="フォーラムの販売ブースで、久留米絣を使った小物や布製品がテーブルいっぱいに並んでいる様子。『久留米絣を使った小物 ろうあ工房つつじ』の看板が掛かっています" loading="lazy">
+              </button>
+              <figcaption>つつじ工房の販売ブース</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="report" id="news-shuwa-day">
+      <div class="when"><div class="y">2026年</div><div class="d">9月23日</div></div>
+      <div>
+        <h3>手話の日イベント（ゆめタウン久留米）</h3>
+        <p>『手話の日』に、ゆめタウン久留米で手話の普及イベントを開きました。久留米市ろうあ協会と手話の会が協力して準備・運営し、買い物に来たお客さんに、手話クイズや指文字スタンプ、手話バッジづくりなどを体験してもらいました。会場が人でいっぱいになるほどの反響で、多くの方に手話と、聞こえない人のことを知ってもらう一日になりました。</p>
+        <div class="flyers">
+          <h4>写真</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。※写真は、会長以外の参加者の顔にモザイクをかけています。</p>
+          <div class="flyer-grid photo-grid">
+            <figure class="flyer-item photo-item">
+              <button type="button" class="flyer-btn photo-btn" data-full="assets/a032.jpg" data-cap="ゆめタウン久留米での集合写真" aria-label="ゆめタウン久留米での集合写真を拡大表示">
+                <img src="assets/a033.jpg" alt="手話の日イベントに参加した人たちが、ゆめタウン久留米の店内で並んで写る集合写真。会長以外の参加者の顔にはモザイクがかかっています" loading="lazy">
+              </button>
+              <figcaption>ゆめタウン久留米での集合写真</figcaption>
+            </figure>
+            <figure class="flyer-item photo-item">
+              <button type="button" class="flyer-btn photo-btn" data-full="assets/a034.jpg" data-cap="石橋文化センター前（ブルーライトアップ）" aria-label="石橋文化センター前（ブルーライトアップ）の写真を拡大表示">
+                <img src="assets/a035.jpg" alt="夜に青くライトアップされた石橋文化センターの前で、参加者たちが階段に並んで写る写真。参加者の顔にはモザイクがかかっています" loading="lazy">
+              </button>
+              <figcaption>石橋文化センター前（ブルーライトアップ）</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="flyers">
+          <h4>動画</h4>
+          <p class="flyer-note">タップすると動画が再生されます（約11秒・縦型）。動画は再生を押したときに読み込みます。</p>
+          <figure class="flyer-item photo-item video-figure">
+            <button type="button" class="video-facade" data-video="assets/a036.mp4" data-poster="assets/a037.jpg" aria-label="石橋文化センターのブルーライトアップの動画を再生">
+              <img src="assets/a038.jpg" alt="青くライトアップされた石橋文化センターの館内に立つ『9月23日は手話の日』のぼり。動画の表紙画像です" loading="lazy">
+              <span class="video-play">▶ 動画を再生</span>
+            </button>
+            <figcaption>石橋文化センターのブルーライトアップ</figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
+
+    <article class="report">
+      <div class="when"><div class="y">2026年</div><div class="d">9月21日</div></div>
+      <div>
+        <h3>敬老会 ― 料亭扇屋</h3>
+        <p>料亭扇屋で敬老会を開きました。会員が集まり、食事をしながら手話で話して楽しい時間を過ごしました。長年協会を支えてくださった先輩への感謝を伝える会です。</p>
+        <div class="facts"><span>会場：料亭扇屋</span></div>
+        <div class="flyers">
+          <h4>写真</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。※写真は、会長以外の参加者の顔にモザイクをかけています。</p>
+          <div class="flyer-grid photo-grid">
+            <figure class="flyer-item photo-item">
+              <button type="button" class="flyer-btn photo-btn" data-full="assets/a039.jpg" data-cap="敬老会の様子" aria-label="敬老会の様子の写真を拡大表示">
+                <img src="assets/a040.jpg" alt="料亭扇屋で開かれた敬老会で、参加者たちが並んで写る集合写真。会長以外の参加者の顔にはモザイクがかかっています" loading="lazy">
+              </button>
+              <figcaption>敬老会の様子</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="report">
+      <div class="when"><div class="y">2026年</div><div class="d">9月7日〜20日</div></div>
+      <div>
+        <h3>パネル展『「見えない」聴覚障害を知る』</h3>
+        <p>9月7日から20日まで、えーるピア久留米2階の市民ギャラリーで、展示『手話の日によせて ―見て、ふれて、手話を知ろう！』を開きました。手話の歴史やデフリンピックの紹介のほか、日常会話や災害時に役立つ手話、口話や筆談などのコミュニケーション方法を紹介しました（久留米市ろうあ協会と、えーるピア久留米生涯学習センターの共催）。この様子は、西日本新聞（2026年9月18日付・筑後版）で取り上げられました。</p>
+        <div class="flyers">
+          <h4>写真</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid photo-grid">
+            <figure class="flyer-item photo-item">
+              <button type="button" class="flyer-btn photo-btn" data-full="assets/a041.jpg" data-cap="展示のチラシ" aria-label="展示のチラシを拡大表示">
+                <img src="assets/a042.jpg" alt="展示『手話の日によせて ―見て、ふれて、手話を知ろう！』のチラシ。9月7日（月）から9月20日（日）10時から17時（最終日は16時まで）、えーるピア久留米2階 市民ギャラリーで、手話の歴史・手話とは？・デフリンピックについての展示を行うこと、入場無料・申し込み不要、主催は久留米市ろうあ協会とえーるピア久留米生涯学習センターであることが書かれています" loading="lazy">
+              </button>
+              <figcaption>展示のチラシ</figcaption>
+            </figure>
+            <figure class="flyer-item photo-item">
+              <button type="button" class="flyer-btn photo-btn" data-full="assets/a043.jpg" data-cap="西日本新聞（2026年9月18日付）" aria-label="西日本新聞（2026年9月18日付）の写真を拡大表示">
+                <img src="assets/a044.jpg" alt="西日本新聞2026年9月18日付・筑後版の紙面。見出し『「見えない」聴覚障害を知る 20日まで、久留米市でパネル展』と、日常会話や災害時に役立つ手話を紹介するパネルの写真が載っています" loading="lazy">
+              </button>
+              <figcaption>西日本新聞（2026年9月18日付）</figcaption>
+            </figure>
+            <figure class="flyer-item photo-item">
+              <button type="button" class="flyer-btn photo-btn" data-full="assets/a045.jpg" data-cap="手話の日ののぼり" aria-label="手話の日ののぼりの写真を拡大表示">
+                <img src="assets/a046.jpg" alt="展示会場に立てられた青いのぼり。『9月23日は手話の日』『手話は、言葉。みんなで、話そう』と書かれ、久留米市ろうあ協会と久留米手話の会の名前が入っています" loading="lazy">
+              </button>
+              <figcaption>手話の日ののぼり</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="report">
+      <div class="when"><div class="y">2026年</div><div class="d">9月10日〜13日</div></div>
+      <div>
+        <h3>第60回全国ろうあ者スポーツ大会 in 佐賀</h3>
+        <p>佐賀市・小城市・基山町で開かれた第60回全国ろうあ者スポーツ大会に、協会から5名が出場しました。バドミントン競技では竹下大凱選手が混合ダブルス（1部）で準優勝しました。ボウリング競技には岩佐幸一選手・平田勝利選手・緒方美智恵選手が出場し、緒方美智恵選手は、沖縄チームの補強選手として女子団体戦で3位に入りました。ソフトボール競技には竹下隆一選手が出場しました。</p>
+        <div class="facts"><span>出場：5名</span><span>バドミントン混合ダブルス（1部）準優勝：竹下大凱</span><span>ボウリング：岩佐幸一・平田勝利・緒方美智恵</span><span>女子団体戦3位：緒方美智恵</span><span>ソフトボール：竹下隆一</span></div>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid photo-grid">
+            <figure class="flyer-item photo-item">
+              <button type="button" class="flyer-btn photo-btn" data-full="assets/a047.jpg" data-cap="大会のチラシ" aria-label="大会のチラシを拡大表示">
+                <img src="assets/a048.jpg" alt="第60回全国ろうあ者スポーツ大会 in 佐賀のチラシ。佐賀県の地図と大会マスコットが描かれ、2026年9月10日（木）〜13日（日）に佐賀市・小城市・三養基郡基山町で開かれること、サッカー競技は11月6日（金）〜8日（日）に小城市で開かれることが書かれています" loading="lazy">
+              </button>
+              <figcaption>大会のチラシ</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="report">
+      <div class="when"><div class="y">2026年</div><div class="d">9月5日〜6日</div></div>
+      <div>
+        <h3>全九州ろうあ者大会・全九州手話通訳者研修会 in 長崎</h3>
+        <p>長崎で開かれた第74回全九州ろうあ者大会と第53回全九州手話通訳者研修会に参加しました。第2講座「魅力的な手話」には参加者315名が集まり、手話の歴史や表現について学びました。</p>
+        <div class="facts"><span>会場：長崎</span><span>第2講座「魅力的な手話」参加者：315名</span></div>
+      </div>
+    </article>
+
+    <article class="report">
+      <div class="when"><div class="y">2026年</div><div class="d">9月2日</div></div>
+      <div>
+        <h3>広報久留米に掲載されました</h3>
+        <p>久留米市の広報誌『広報久留米』2026年9月号で、手話の特集『手話があれば伝わります』が掲載されました。会長・瀧本大介のインタビューのほか、会長が描いた手話イラスト、手話入門教室や9月23日の手話の日のイベント案内も紹介されています。</p>
+        <p style="margin-top:10px"><a href="https://www.city.kurume.fukuoka.jp/1050kurashi/2135kouhou/32609kouhoushi/index.html" target="_blank" rel="noopener">広報久留米（久留米市公式サイト）</a></p>
+        <div class="flyers">
+          <h4>写真</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid photo-grid">
+            <figure class="flyer-item photo-item">
+              <button type="button" class="flyer-btn photo-btn" data-full="assets/a049.jpg" data-cap="広報久留米 2026年9月号（特集ページ）" aria-label="広報久留米 2026年9月号（特集ページ）の写真を拡大表示">
+                <img src="assets/a050.jpg" alt="広報久留米2026年9月号の特集ページ『手話があれば伝わります』。会長・瀧本大介のインタビューと写真が載っています" loading="lazy">
+              </button>
+              <figcaption>広報久留米 2026年9月号（特集ページ）</figcaption>
+            </figure>
+            <figure class="flyer-item photo-item">
+              <button type="button" class="flyer-btn photo-btn" data-full="assets/a051.jpg" data-cap="広報久留米 2026年9月号（手話にチャレンジ）" aria-label="広報久留米 2026年9月号（手話にチャレンジ）の写真を拡大表示">
+                <img src="assets/a052.jpg" alt="広報久留米2026年9月号の『手話にチャレンジ』のページ。会長が描いた手話イラストと、手話入門教室や手話の日のイベント案内が載っています" loading="lazy">
+              </button>
+              <figcaption>広報久留米 2026年9月号（手話にチャレンジ）</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="report">
+      <div class="when"><div class="y">2026年</div><div class="d">8月22日</div></div>
+      <div>
+        <h3>救命講習 ― 久留米広域消防本部</h3>
+        <p>久留米広域消防本部で救命講習（心肺蘇生・AED）を、会員3名が受講しました。心肺蘇生法（胸骨圧迫）やAEDの使い方を学びました。AEDにはイラスト付きの説明表示があり、聞こえない人でも命を救う担い手になれることを学びました。</p>
+        <div class="facts"><span>会場：久留米広域消防本部</span><span>受講：会員3名</span><span>内容：心肺蘇生法（胸骨圧迫）／AEDの使い方</span></div>
+      </div>
+    </article>
+
+    <article class="report">
+      <div class="when"><div class="y">2026年</div><div class="d">7月30日</div></div>
+      <div>
+        <h3>市長懇談会 ― 原口新五市長と意見交換</h3>
+        <p>久留米市長・原口新五さまと意見交換を行いました。デフリンピックについての挨拶、災害時の取り組み、手話言語条例について話しました。手話の会と一緒に参加しました。</p>
+        <div class="facts"><span>参加：手話の会と合同</span><span>テーマ：手話言語条例／災害時の取り組み</span></div>
+        <div class="flyers">
+          <h4>写真</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。※写真は、会長と市長以外の参加者の顔にモザイクをかけています。</p>
+          <div class="flyer-grid photo-grid">
+            <figure class="flyer-item photo-item">
+              <button type="button" class="flyer-btn photo-btn" data-full="assets/a053.jpg" data-cap="市長懇談会にて" aria-label="市長懇談会にての写真を拡大表示">
+                <img src="assets/a054.jpg" alt="市長懇談会で、久留米市のバックパネルの前に参加者が並んで写る集合写真。会長と市長の顔が見え、ほかの参加者の顔にはモザイクがかかっています" loading="lazy">
+              </button>
+              <figcaption>市長懇談会にて</figcaption>
+            </figure>
+            <figure class="flyer-item photo-item">
+              <button type="button" class="flyer-btn photo-btn" data-full="assets/a055.jpg" data-cap="市長懇談会にて" aria-label="市長懇談会にての写真を拡大表示">
+                <img src="assets/a056.jpg" alt="市長懇談会で、テーブルを挟んで手話で話す会長と、それを真剣に聞く原口新五市長。右端に半分だけ写った参加者の顔にはモザイクがかかっています" loading="lazy">
+              </button>
+              <figcaption>市長懇談会にて</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="report">
+      <div class="when"><div class="y">2026年</div><div class="d">7月25日</div></div>
+      <div>
+        <h3>国語教室 ― えーるピア久留米</h3>
+        <p>えーるピア久留米で国語教室を開きました。テーマは「文章力を伸ばそう」です。講師は久留米聴覚特別支援学校の先生で、助詞の使い方や文章の組み立て方などを学びました。</p>
+        <div class="facts"><span>会場：えーるピア久留米</span><span>テーマ：「文章力を伸ばそう」</span><span>講師：久留米聴覚特別支援学校の先生</span></div>
+        <div class="flyers">
+          <h4>写真</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。※写真は、顔が写っている参加者にモザイクをかけています。</p>
+          <div class="flyer-grid photo-grid">
+            <figure class="flyer-item photo-item">
+              <button type="button" class="flyer-btn photo-btn" data-full="assets/a057.jpg" data-cap="国語教室の様子" aria-label="国語教室の様子を拡大表示">
+                <img src="assets/a058.jpg" alt="えーるピア久留米の会議室で、ホワイトボードの前に立つ講師の説明を聞きながら学ぶ参加者たちの様子。顔が写っている参加者にはモザイクがかかっています" loading="lazy">
+              </button>
+              <figcaption>国語教室の様子</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="report">
+      <div class="when"><div class="y">2026年</div><div class="d">6月28日</div></div>
+      <div>
+        <h3>防災グループワーク</h3>
+        <p>防災グループワークを行い、災害への備えや災害時の対応について話し合いました。</p>
+        <div class="flyers">
+          <h4>写真</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。※写真は、参加者の顔にモザイクをかけています。</p>
+          <div class="flyer-grid photo-grid">
+            <figure class="flyer-item photo-item">
+              <button type="button" class="flyer-btn photo-btn" data-full="assets/a059.jpg" data-cap="防災グループワークの様子" aria-label="防災グループワークの様子を拡大表示">
+                <img src="assets/a060.jpg" alt="会議室でテーブルを囲み、防災について話し合う参加者たちの様子。参加者の顔にはモザイクがかかっています" loading="lazy">
+              </button>
+              <figcaption>防災グループワークの様子</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="report">
+      <div class="when"><div class="y">2026年</div><div class="d">6月13日</div></div>
+      <div>
+        <h3>講演会『満州から命がけで帰還した道』</h3>
+        <p>講演会『満州から命がけで帰還した道 ―85歳が語る戦争体験―』を、えーるピア久留米で開催しました。講師は赤星孜（あかほし つとむ）氏です。約70人が参加しました。この講演会の様子は、西日本新聞（2026年6月24日付）で大きく取り上げられました。</p>
+        <div class="facts"><span>会場：えーるピア久留米</span><span>講師：赤星孜氏</span></div>
+        <div class="flyers">
+          <h4>写真</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。※写真は、奥に座る女性の顔にのみモザイクをかけています。</p>
+          <div class="flyer-grid photo-grid">
+            <figure class="flyer-item photo-item">
+              <button type="button" class="flyer-btn photo-btn" data-full="assets/a061.jpg" data-cap="講演する赤星孜さん" aria-label="講演する赤星孜さんの写真を拡大表示">
+                <img src="assets/a062.jpg" alt="スクリーンの前に立ち、手話で講演する赤星孜さん。奥に座る女性の顔にはモザイクがかかっています" loading="lazy">
+              </button>
+              <figcaption>講演する赤星孜さん</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="flyers">
+          <h4>新聞記事</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid photo-grid">
+            <figure class="flyer-item photo-item">
+              <button type="button" class="flyer-btn photo-btn" data-full="assets/a063.jpg" data-cap="西日本新聞（2026年6月24日付）" aria-label="西日本新聞（2026年6月24日付）の写真を拡大表示">
+                <img src="assets/a064.jpg" alt="西日本新聞（2026年6月24日付）の紙面。見出し「満州引き揚げ 手話で語る 赤星さん、久留米で講演」と、手話で語る赤星孜さんの写真、講演の内容を伝える記事が掲載されています" loading="lazy">
+              </button>
+              <figcaption>西日本新聞（2026年6月24日付）</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid photo-grid">
+            <figure class="flyer-item photo-item">
+              <button type="button" class="flyer-btn photo-btn" data-full="assets/a065.jpg" data-cap="講演会『満州から命がけで帰還した道』チラシ（表面）" aria-label="講演会『満州から命がけで帰還した道』チラシの表面を拡大表示">
+                <img src="assets/a066.jpg" alt="講演会『満州から命がけで帰還した道 ―85歳が語る戦争体験―』のチラシ表面。焼け野原を歩く人々のイラストと、手話で語る講師・赤星孜氏の写真、令和8年6月13日（土）朝10時〜昼12時半、えーるピア久留米301・302、ろうあ会員2,000円・非会員3,000円と書かれています" loading="lazy">
+              </button>
+              <figcaption>表面</figcaption>
+            </figure>
+            <figure class="flyer-item photo-item">
+              <button type="button" class="flyer-btn photo-btn" data-full="assets/a067.jpg" data-cap="講演会『満州から命がけで帰還した道』チラシ（裏面）" aria-label="講演会『満州から命がけで帰還した道』チラシの裏面を拡大表示">
+                <img src="assets/a068.jpg" alt="講演会『満州から命がけで帰還した道』のチラシ裏面。講師・赤星孜（あかほし つとむ）氏の顔写真とプロフィール（昭和16年3月6日生まれ、熊本県立熊本聾学校高等部卒業、国立ろうあ者更生指導所修了など）、問い合わせ・申し込み先（メール、SMS、LINE、FAX）と申し込み欄が書かれています" loading="lazy">
+              </button>
+              <figcaption>裏面</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="report">
+      <div class="when"><div class="y">2026年</div><div class="d">5月10日</div></div>
+      <div>
+        <h3>5月10日 手話奉仕員養成講座の開校式</h3>
+        <p>手話奉仕員養成講座の開校式を行いました。</p>
+      </div>
+    </article>
+
+    <article class="report">
+      <div class="when"><div class="y">2026年</div><div class="d">4月29日</div></div>
+      <div>
+        <h3>つつじ工房まつり</h3>
+        <p>つつじ工房まつりが開催されました。</p>
+      </div>
+    </article>
+
+    <article class="report">
+      <div class="when"><div class="y">2026年</div><div class="d">4月19日</div></div>
+      <div>
+        <h3>第51回定期総会</h3>
+        <p>第51回定期総会を開きました。来賓として原口新五市長、藤林市議会議員、米村身体障害者福祉協会会長にご出席いただきました。午後は災害講演会を行い、防災士の石橋尚徳さん（熊本県）が『熊本地震から10年！あれから振り返って』と題して、2016年の熊本地震の体験をワークショップ形式で話しました。平本龍之介は『能登半島に行ってきた』を報告しました。</p>
+        <div class="facts"><span>参加：40人</span><span>主催：久留米市ろうあ協会</span></div>
+        <div class="flyers">
+          <h4>写真</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid photo-grid">
+            <figure class="flyer-item photo-item">
+              <button type="button" class="flyer-btn photo-btn" data-full="assets/a069.jpg" data-cap="講演する石橋尚徳さん" aria-label="講演する石橋尚徳さんの写真を拡大表示">
+                <img src="assets/a070.jpg" alt="第51回定期総会の会場で、「熊本地震から10年！あれから振り返って」のスライドを背に講演する、青い服の石橋尚徳さん。参加者は後ろ姿で写っています" loading="lazy">
+              </button>
+              <figcaption>講演する石橋尚徳さん</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+  <!-- 手話への理解を広げる -->
+  <section id="sign" aria-labelledby="sign-h">
+    <div class="sec-head"><h2 id="sign-h">手話への理解を広げる</h2><span class="en">Understanding Sign Language</span></div>
+    <div class="sign-wrap">
+      <div class="sign-top">
+        <div class="sign-img photo-tap" data-full="assets/a071.jpg" data-cap="手話は、ことば。手話が自然に行き交う、だれもがともに生きる共生社会へ" tabindex="0" role="button" aria-label="手話で交流する人々の写真を高画質で拡大表示">
+          <img src="assets/a072.jpg" alt="公園で手話で笑顔で交流する子どもや高齢者、車椅子の人など多様な人々。「手話は、ことば。」の文字入り">
+        </div>
+        <div class="sign-side">
+          <div class="sign-card"><h3>手話は言語です</h3><p>手話は、聞こえない人にとって大切な言語です。手や顔の動き、表情を使って気持ちや情報を伝えます。音声言語と同じように、豊かな表現を持つ言語です。</p></div>
+          <div class="sign-card"><h3>手話言語条例への働きかけ</h3><p>久留米市で手話への理解が広がるよう、手話言語条例について市との意見交換を続けています。市長懇談会でも大切なテーマとして取り上げました。</p></div>
+        </div>
+      </div>
+      <div class="sign-cards">
+        <div class="sign-card"><h3>情報保障について</h3><p>講演会や行事では、手話通訳や筆談など、聞こえない人に情報が届く工夫（情報保障）が大切です。困ったときは、筆談やスマートフォンの文字表示でも伝えることができます。まずは「伝えたい」という気持ちが第一歩です。</p></div>
+        <div class="sign-card"><h3>手話を学ぶ機会</h3><h4>手話奉仕員養成講座</h4><p>毎年3月から、久留米市広報で募集します。開講は5月です。</p><h4>手話教室</h4><p>北野・三潴・城島・田主丸で、年毎（持ち回り）で開催しています。</p></div>
+      </div>
+    </div>
+    <div class="shuwa-guide" id="shuwa-guide" aria-labelledby="shuwa-guide-h">
+      <div class="shuwa-guide-head"><h3 id="shuwa-guide-h">手話の会　例会</h3><span class="en">Sign Language Circles</span></div>
+      <p class="shuwa-lead">久留米市内では、手話を学び、交流できる手話の会が開かれています。</p>
+      <div class="shuwa-grid">
+        <article class="shuwa-card">
+          <h4>久留米手話の会</h4>
+          <ul>
+            <li><span class="day">毎週火曜日　19時〜21時</span><span class="place">えーるピア久留米</span><br><span class="note">※第4火曜日は休み</span></li>
+            <li><span class="day">第4土曜日　12時〜15時</span><span class="place">えーるピア久留米</span></li>
+            <li><span class="day">毎週水曜日　10時〜12時</span><span class="place">えーるピア久留米</span></li>
+          </ul>
+          <div class="shuwa-venue">
+            <p class="addr"><b>住所：</b>久留米市諏訪野町1830-6</p>
+            <a class="shuwa-map-link" href="https://www.google.com/maps/search/?api=1&query=%E3%81%88%E3%83%BC%E3%82%8B%E3%83%94%E3%82%A2%E4%B9%85%E7%95%99%E7%B1%B3%20%E4%B9%85%E7%95%99%E7%B1%B3%E5%B8%82%E8%AB%8F%E8%A8%AA%E9%87%8E%E7%94%BA1830-6" target="_blank" rel="noopener noreferrer">地図を見る（Googleマップ）</a>
+          </div>
+        </article>
+        <article class="shuwa-card">
+          <h4>北野手話の会</h4>
+          <ul>
+            <li><span class="day">毎週火曜日　19時〜21時</span><span class="place">北野生涯学習センター</span></li>
+          </ul>
+          <div class="shuwa-venue">
+            <p class="addr"><b>住所：</b>久留米市北野町中273-1</p>
+            <a class="shuwa-map-link" href="https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E9%87%8E%E7%94%9F%E6%B6%AF%E5%AD%A6%E7%BF%92%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%20%E4%B9%85%E7%95%99%E7%B1%B3%E5%B8%82%E5%8C%97%E9%87%8E%E7%94%BA%E4%B8%AD273-1" target="_blank" rel="noopener noreferrer">地図を見る（Googleマップ）</a>
+          </div>
+        </article>
+      </div>
+      <div class="shuwa-note">
+        <span class="shuwa-note-label">お知らせ</span>
+        <p>久留米市内には、他にも手話を学べる会があります。詳しくはお問い合わせください。</p>
+      </div>
+    </div>
+    <div class="sign-day">
+      <div class="day-badge"><span class="md">9/23</span><span class="lbl">手話の日</span></div>
+      <div>
+        <h3>9月23日は「手話の日」</h3>
+        <p>国連が定めた「手話言語の国際デー」です。日本でも「手話の日」として、手話への理解を広げる取り組みが各地で行われています。</p>
+        <p>久留米市ろうあ協会でも、手話の日実行委員会を中心に、手話の日の取り組みを進めています。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 新聞記事一覧 -->
+  <section id="press" aria-labelledby="press-h">
+    <div class="sec-head"><h2 id="press-h">新聞記事一覧</h2><span class="en">Press</span></div>
+    <p class="sec-lead">協会の活動や取り組みが、新聞で紹介されました。画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+    <div class="photo-grid">
+      <figure class="flyer-item photo-item">
+        <button type="button" class="flyer-btn photo-btn" data-full="assets/a018.jpg" data-cap="日本聴力障害新聞（第923号）「救急時の意思疎通を支える SOSカード」" aria-label="日本聴力障害新聞（第923号）の記事を拡大表示">
+          <img src="assets/a019.jpg" alt="日本聴力障害新聞 第923号の紙面。見出し「救急時の意思疎通を支える SOSカード」と、SOSハンドブックのイラスト、春日・大野城・那珂川消防署の救急隊が使用するSOSカードの写真が載っています" loading="lazy">
+        </button>
+        <figcaption>日本聴力障害新聞（第923号）「救急時の意思疎通を支える SOSカード」</figcaption>
+      </figure>
+      <figure class="flyer-item photo-item">
+        <button type="button" class="flyer-btn photo-btn" data-full="assets/a073.jpg" data-cap="2023年9月21日 西日本新聞「『手話は言語』普及願う ―石橋文化ホールを青くライトアップ」" aria-label="2023年9月21日 西日本新聞の記事を拡大表示">
+          <img src="assets/a074.jpg" alt="西日本新聞2023年9月21日付の紙面。見出し「『手話は言語』普及願う」と「石橋文化ホールを青くライトアップ」が載っています" loading="lazy">
+        </button>
+        <figcaption>2023年9月21日 西日本新聞「『手話は言語』普及願う ―石橋文化ホールを青くライトアップ」</figcaption>
+      </figure>
+      <figure class="flyer-item photo-item">
+        <button type="button" class="flyer-btn photo-btn" data-full="assets/a075.jpg" data-cap="2023年9月「石橋文化ホール あす青色 ―ライトアップ 手話言語の国際デー」" aria-label="2023年9月の新聞記事を拡大表示">
+          <img src="assets/a076.jpg" alt="2023年9月の新聞紙面。見出し「石橋文化ホール あす青色」と「ライトアップ 手話言語の国際デー」が載っています" loading="lazy">
+        </button>
+        <figcaption>2023年9月「石橋文化ホール あす青色 ―ライトアップ 手話言語の国際デー」</figcaption>
+      </figure>
+      <figure class="flyer-item photo-item">
+        <button type="button" class="flyer-btn photo-btn" data-full="assets/a077.jpg" data-cap="2022年 西日本新聞「災害時の情報格差 解消の一歩に ―久留米市ろうあ協会 初の勉強会」" aria-label="2022年 西日本新聞の記事を拡大表示">
+          <img src="assets/a078.jpg" alt="西日本新聞の紙面。見出し「災害時の情報格差 解消の一歩に」と、勉強会で災害時の備えについて意見交換する参加者たちの写真が載っています" loading="lazy">
+        </button>
+        <figcaption>2022年 西日本新聞「災害時の情報格差 解消の一歩に ―久留米市ろうあ協会 初の勉強会」</figcaption>
+      </figure>
+      <figure class="flyer-item photo-item">
+        <button type="button" class="flyer-btn photo-btn" data-full="assets/a079.jpg" data-cap="2022年 西日本新聞「聴覚障害の店主 ラーメン ―久留米に1日限定出店」" aria-label="2022年 西日本新聞のラーメン出店の記事を拡大表示">
+          <img src="assets/a080.jpg" alt="西日本新聞の紙面。見出し「聴覚障害の店主 ラーメン」「久留米に1日限定出店」と、久留米市での出店でラーメンを作る店主の写真が載っています" loading="lazy">
+        </button>
+        <figcaption>2022年 西日本新聞「聴覚障害の店主 ラーメン ―久留米に1日限定出店」</figcaption>
+      </figure>
+      <figure class="flyer-item photo-item">
+        <button type="button" class="flyer-btn photo-btn" data-full="assets/a081.jpg" data-cap="2022年「ラーメンが広げる手話 ―客も覚え『ごちそうさま』」" aria-label="2022年のラーメンと手話の記事を拡大表示">
+          <img src="assets/a082.jpg" alt="新聞の紙面。見出し「ラーメンが広げる手話」と「客も覚え『ごちそうさま』」、麺を上げる店主の写真が載っています" loading="lazy">
+        </button>
+        <figcaption>2022年「ラーメンが広げる手話 ―客も覚え『ごちそうさま』」</figcaption>
+      </figure>
+      <figure class="flyer-item photo-item">
+        <button type="button" class="flyer-btn photo-btn" data-full="assets/a083.jpg" data-cap="2020年「聴覚障害者の悩み 漫画に ―マスクで表情分からず困る」" aria-label="2020年の漫画の記事を拡大表示">
+          <img src="assets/a084.jpg" alt="新聞の紙面。見出し「聴覚障害者の悩み 漫画に」「マスクで表情分からず困る」と、タブレットで漫画を描く平本龍之介さんの写真と漫画のコマが載っています" loading="lazy">
+        </button>
+        <figcaption>2020年「聴覚障害者の悩み 漫画に ―マスクで表情分からず困る」</figcaption>
+      </figure>
+      <figure class="flyer-item photo-item">
+        <button type="button" class="flyer-btn photo-btn" data-full="assets/a085.jpg" data-cap="2020年「聴覚障害の平本さん 連載漫画を季刊紙に」" aria-label="2020年の連載漫画の記事を拡大表示">
+          <img src="assets/a086.jpg" alt="新聞の記事。「聴覚障害の平本さん 連載漫画を季刊紙に」という見出しで、季刊紙「くるろう新聞」に連載漫画が折り込みで始まったことを伝えています" loading="lazy">
+        </button>
+        <figcaption>2020年「聴覚障害の平本さん 連載漫画を季刊紙に」</figcaption>
+      </figure>
+      <figure class="flyer-item photo-item">
+        <button type="button" class="flyer-btn photo-btn" data-full="assets/a087.jpg" data-cap="2020年 西日本新聞「豪雨が聞こえない恐怖 ―災害時 聴覚障害者は」" aria-label="2020年 西日本新聞の豪雨の記事を拡大表示">
+          <img src="assets/a088.jpg" alt="西日本新聞の紙面。見出し「豪雨が聞こえない恐怖」と「災害時 聴覚障害者は」、数日前にあふれた自宅裏の側溝を見つめる男性の写真が載っています" loading="lazy">
+        </button>
+        <figcaption>2020年 西日本新聞「豪雨が聞こえない恐怖 ―災害時 聴覚障害者は」</figcaption>
+      </figure>
+      <figure class="flyer-item photo-item">
+        <button type="button" class="flyer-btn photo-btn" data-full="assets/a089.jpg" data-cap="2018年9月3日 毎日新聞「聴覚障害者2人が講演 ―手話漫才などが盛況」" aria-label="2018年9月3日 毎日新聞の記事を拡大表示">
+          <img src="assets/a090.jpg" alt="毎日新聞2018年9月3日付の紙面。見出し「聴覚障害者2人が講演」と、手話で漫才をする平本龍之介さんと山岸伸夫さんの写真が載っています" loading="lazy">
+        </button>
+        <figcaption>2018年9月3日 毎日新聞「聴覚障害者2人が講演 ―手話漫才などが盛況」</figcaption>
+      </figure>
+      <figure class="flyer-item photo-item">
+        <button type="button" class="flyer-btn photo-btn" data-full="assets/a091.jpg" data-cap="2018年 西日本新聞 コラム「記者有情 ―聞こえない世界」" aria-label="2018年 西日本新聞のコラムを拡大表示">
+          <img src="assets/a092.jpg" alt="西日本新聞のコラム「記者有情」の紙面。見出し「聞こえない世界」で、平本龍之介さんらの講演会を取材した記者のコラムが載っています" loading="lazy">
+        </button>
+        <figcaption>2018年 西日本新聞 コラム「記者有情 ―聞こえない世界」</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 過去のイベント紹介 -->
+  <section id="past-event" aria-labelledby="past-event-h">
+    <div class="sec-head"><h2 id="past-event-h">過去のイベント紹介</h2><span class="en">Past Events</span></div>
+    <p class="sec-lead">気になるイベントをタップすると、詳しい情報やチラシが開きます。もう一度タップすると閉じます。</p>
+    <div class="event-list">
+
+      <details class="event-detail">
+        <summary class="ev-summary">
+          <span class="ev-meta"><span class="ev-date">2026年11月21日（土）</span><span class="ev-role">後援：久留米市ろうあ協会</span></span>
+          <span class="ev-title-row"><h3>あつまれ！かいじゅうの森</h3><span class="ev-toggle" aria-hidden="true"><span class="ev-toggle-label"></span><span class="ev-arrow"></span></span></span>
+        </summary>
+        <div class="ev-body">
+        <p class="ev-lead">きこえない・きこえにくい人も、きこえる人も、手話を真ん中にコミュニケーションを楽しもう！ 子どもから大人まで楽しめる1日です。手話を知らない人も大歓迎。地域のみなさんも、遠くからのお客さまも、どなたでも参加できます。</p>
+        <dl class="event-dl">
+          <div><dt>日時</dt><dd>10:30〜15:30</dd></div>
+          <div><dt>場所</dt><dd>久留米シティプラザ内 六角堂広場</dd></div>
+          <div><dt>参加</dt><dd>入場無料・申込不要。手話通訳・要約筆記あり</dd></div>
+          <div><dt>内容</dt><dd>飲食ブース、販売ブース、ステージイベント、展示・交流ブースなど。救急車の体験乗車もありました。</dd></div>
+          <div><dt>協会の出展</dt><dd>久留米市ろうあ協会は後援し、展示・交流ブースで「手話教室」を出しました。</dd></div>
+          <div><dt>主催</dt><dd>聴覚障害教育支援NPO法人言葉の森くるめ</dd></div>
+        </dl>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid">
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a093.jpg" data-cap="あつまれ！かいじゅうの森 チラシ（表面）" aria-label="あつまれ！かいじゅうの森のチラシ表面を拡大表示">
+                <img src="assets/a094.jpg" alt="「あつまれ！かいじゅうの森」のチラシ表面。2026年11月21日（土）10:30〜15:30、久留米シティプラザ内 六角堂広場、入場無料・申込不要と書かれています" loading="lazy">
+              </button>
+              <figcaption>表面</figcaption>
+            </figure>
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a095.jpg" data-cap="あつまれ！かいじゅうの森 チラシ（裏面）" aria-label="あつまれ！かいじゅうの森のチラシ裏面を拡大表示">
+                <img src="assets/a096.jpg" alt="「あつまれ！かいじゅうの森」のチラシ裏面。飲食・販売ブース、ステージイベント、展示・交流ブースの内容と、久留米シティプラザへのアクセスが書かれています" loading="lazy">
+              </button>
+              <figcaption>裏面（ブース・アクセス）</figcaption>
+            </figure>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="event-detail">
+        <summary class="ev-summary">
+          <span class="ev-meta"><span class="ev-date">2026年11月15日（日）</span></span>
+          <span class="ev-title-row"><h3>ろう勤王僧 宇都宮黙霖</h3><span class="ev-toggle" aria-hidden="true"><span class="ev-toggle-label"></span><span class="ev-arrow"></span></span></span>
+          <span class="ev-speaker">講師：松岡雅之氏</span>
+        </summary>
+        <div class="ev-body">
+        <p class="ev-lead">呉ろうあ協会会長の松岡雅之氏を講師に迎え、幕末のろうの僧・宇都宮黙霖の生涯と功績についてお話しいただきました。参加者は41人でした。</p>
+        <dl class="event-dl">
+          <div><dt>講師</dt><dd>松岡雅之氏（呉ろうあ協会会長）</dd></div>
+          <div><dt>場所</dt><dd>久留米市福祉会館</dd></div>
+          <div><dt>参加者</dt><dd>41人</dd></div>
+        </dl>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid">
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a097.jpg" data-cap="ろう勤王僧 宇都宮黙霖 チラシ（表面）" aria-label="ろう勤王僧 宇都宮黙霖のチラシ表面を拡大表示">
+                <img src="assets/a098.jpg" alt="「ろう勤王僧 宇都宮黙霖」のチラシ表面。著書『黙霖』を手にした講師の松岡雅之氏の写真と宇都宮黙霖の肖像、令和8年11月15日（日）、場所は福祉会館（久留米市長門石1-1-32）、講演時間は午後1時〜午後3時、参加費などが書かれています" loading="lazy">
+              </button>
+              <figcaption>チラシ（表面）</figcaption>
+            </figure>
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a099.jpg" data-cap="ろう勤王僧 宇都宮黙霖 チラシ（裏面）" aria-label="ろう勤王僧 宇都宮黙霖のチラシ裏面を拡大表示">
+                <img src="assets/a100.jpg" alt="「ろう勤王僧 宇都宮黙霖」のチラシ裏面。講師・松岡雅之氏の顔写真とプロフィール（呉市広町生まれ、2014年頃から宇都宮黙霖の研究を始め、2022年に『ろう勤王僧 宇都宮黙霖の生涯』、2025年に『黙霖Ⅱ』を発行、呉ろうあ協会会長など）、申し込み・問い合わせ先（メール、SMS、LINE、FAX）と申込欄（お名前・希望枚数・同伴者のお名前・連絡先、会員／非会員）が書かれています" loading="lazy">
+              </button>
+              <figcaption>チラシ（裏面）</figcaption>
+            </figure>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="event-detail">
+        <summary class="ev-summary">
+          <span class="ev-meta"><span class="ev-date">2026年9月23日（水・祝）</span></span>
+          <span class="ev-title-row"><h3>9月23日は手話の日（ブルーライトアップ）</h3><span class="ev-toggle" aria-hidden="true"><span class="ev-toggle-label"></span><span class="ev-arrow"></span></span></span>
+        </summary>
+        <div class="ev-body">
+        <dl class="event-dl">
+          <div><dt>日時</dt><dd>11:00〜15:00</dd></div>
+          <div><dt>場所</dt><dd>ゆめタウン久留米 催事エリア（2F）2か所（グローバルワーク、ロフトの前）</dd></div>
+          <div><dt>内容</dt><dd>手話クイズ・手話教室、手話関連展示・手話イラストバッジ作り、スタンプラリー（指文字イラスト）</dd></div>
+          <div><dt>ライトアップ</dt><dd>石橋文化センター 18時から</dd></div>
+          <div><dt>主催</dt><dd>久留米市ろうあ協会（後援：久留米市、協力：久留米手話の会・北野手話の会）</dd></div>
+        </dl>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid">
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a101.png" data-cap="9月23日は手話の日 チラシ" aria-label="9月23日は手話の日のチラシを拡大表示">
+                <img src="assets/a102.jpg" alt="「9月23日は手話の日」のチラシ。青い背景に黄色の大きなタイトルと手話をする人たちのイラスト、「元気だよ」「うれしい」「こんにちは」「ありがとう」の吹き出し、9月23日（水・祝）11:00〜15:00、ゆめタウン久留米 催事エリア（2F）2か所、手話クイズ・手話教室などの内容と、石橋文化センターで18時からライトアップする案内が書かれています" loading="lazy">
+              </button>
+              <figcaption>チラシ</figcaption>
+            </figure>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="event-detail">
+        <summary class="ev-summary">
+          <span class="ev-meta"><span class="ev-date">2025年12月7日（日）</span></span>
+          <span class="ev-title-row"><h3>デフW クリスマス会</h3><span class="ev-toggle" aria-hidden="true"><span class="ev-toggle-label"></span><span class="ev-arrow"></span></span></span>
+          <span class="ev-speaker">出演：デフW（長谷川翔平・奥村泰人）</span>
+        </summary>
+        <div class="ev-body">
+        <dl class="event-dl">
+          <div><dt>出演</dt><dd>デフW（長谷川翔平・奥村泰人）</dd></div>
+          <div><dt>場所</dt><dd>三潴生涯学習センター</dd></div>
+        </dl>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid">
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a103.png" data-cap="デフW クリスマス会 チラシ（表）" aria-label="デフW クリスマス会のチラシ表を拡大表示">
+                <img src="assets/a104.jpg" alt="「デフW クリスマス会」のチラシ表。赤いクリスマスの背景にデフWの長谷川翔平さんと奥村泰人さんの写真、2025年12月7日（日）、三潴生涯学習センター、午前11時30分〜午後3時、参加費などが書かれています" loading="lazy">
+              </button>
+              <figcaption>表</figcaption>
+            </figure>
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a105.jpg" data-cap="デフW クリスマス会 チラシ（裏）" aria-label="デフW クリスマス会のチラシ裏を拡大表示">
+                <img src="assets/a106.jpg" alt="「デフW クリスマス会」のチラシ裏。デフWのプロフィール、クリスマス会の内容、問い合わせ・申し込み先と申込書が書かれています" loading="lazy">
+              </button>
+              <figcaption>裏</figcaption>
+            </figure>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="event-detail">
+        <summary class="ev-summary">
+          <span class="ev-meta"><span class="ev-date">2025年10月19日（日）</span></span>
+          <span class="ev-title-row"><h3>創立50周年記念式典・記念講演</h3><span class="ev-toggle" aria-hidden="true"><span class="ev-toggle-label"></span><span class="ev-arrow"></span></span></span>
+          <span class="ev-speaker">記念講演：今井彰人氏</span>
+        </summary>
+        <div class="ev-body">
+        <dl class="event-dl">
+          <div><dt>記念講演</dt><dd>今井彰人氏『日本手話の凄さ』</dd></div>
+          <div><dt>場所</dt><dd>ホテルニュープラザ久留米</dd></div>
+        </dl>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid">
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a107.jpg" data-cap="創立50周年記念式典・記念講演 チラシ" aria-label="創立50周年記念式典・記念講演のチラシを拡大表示">
+                <img src="assets/a108.jpg" alt="「創立50周年記念式典・記念講演」のチラシ。青空と筑後川を背景に手話をする手と「50th ANNIVERSARY」の文字、2025年10月19日（日）、会場はホテルニュープラザ久留米、記念講演は今井彰人氏『日本手話の凄さ』と書かれています" loading="lazy">
+              </button>
+              <figcaption>チラシ</figcaption>
+            </figure>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="event-detail">
+        <summary class="ev-summary">
+          <span class="ev-meta"><span class="ev-date">2025年8月3日（日）</span></span>
+          <span class="ev-title-row"><h3>「手話で分かる終活」</h3><span class="ev-toggle" aria-hidden="true"><span class="ev-toggle-label"></span><span class="ev-arrow"></span></span></span>
+          <span class="ev-speaker">講師：工藤宏之氏</span>
+        </summary>
+        <div class="ev-body">
+        <dl class="event-dl">
+          <div><dt>講師</dt><dd>工藤宏之氏</dd></div>
+          <div><dt>場所</dt><dd>福祉会館</dd></div>
+        </dl>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid">
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a109.png" data-cap="学習会「手話で分かる終活」チラシ" aria-label="学習会「手話で分かる終活」のチラシを拡大表示">
+                <img src="assets/a110.jpg" alt="学習会「手話で分かる終活 〜『大切な人へ』今できること〜」のチラシ。黄色い背景に講師の工藤宏之氏の写真、令和7年8月3日（日）、場所は福祉会館と書かれています" loading="lazy">
+              </button>
+              <figcaption>チラシ</figcaption>
+            </figure>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="event-detail">
+        <summary class="ev-summary">
+          <span class="ev-meta"><span class="ev-date">2025年3月15日（土）</span></span>
+          <span class="ev-title-row"><h3>音のない 〜デフリンピックを知ってる？〜</h3><span class="ev-toggle" aria-hidden="true"><span class="ev-toggle-label"></span><span class="ev-arrow"></span></span></span>
+          <span class="ev-speaker">講師：久住呂文華氏</span>
+        </summary>
+        <div class="ev-body">
+        <dl class="event-dl">
+          <div><dt>講師</dt><dd>久住呂文華氏</dd></div>
+          <div><dt>場所</dt><dd>えーるピア久留米</dd></div>
+        </dl>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid">
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a111.jpg" data-cap="音のない 〜デフリンピックを知ってる？〜 チラシ" aria-label="音のない 〜デフリンピックを知ってる？〜のチラシを拡大表示">
+                <img src="assets/a112.jpg" alt="「音のない 〜デフリンピックを知ってる？〜」のチラシ。虹色の背景にスポーツをする人たちのシルエットと、講師のデフサッカー女子日本代表候補・久住呂文華氏の写真、令和7年3月15日（土）昼1時〜昼4時、会場えーるピア久留米、参加費無料と書かれています" loading="lazy">
+              </button>
+              <figcaption>チラシ</figcaption>
+            </figure>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="event-detail">
+        <summary class="ev-summary">
+          <span class="ev-meta"><span class="ev-date">2024年9月23日（月・祝）</span></span>
+          <span class="ev-title-row"><h3>ブルーライトアップ in 久留米（手話言語の国際デー）</h3><span class="ev-toggle" aria-hidden="true"><span class="ev-toggle-label"></span><span class="ev-arrow"></span></span></span>
+          <span class="ev-speaker">講師：吉田忠雄氏</span>
+        </summary>
+        <div class="ev-body">
+        <dl class="event-dl">
+          <div><dt>場所</dt><dd>石橋文化会館</dd></div>
+        </dl>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid">
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a113.png" data-cap="ブルーライトアップ in 久留米（手話言語の国際デー）チラシ" aria-label="ブルーライトアップ in 久留米のチラシを拡大表示">
+                <img src="assets/a114.jpg" alt="「ブルーライトアップ in 久留米」のチラシ。青くライトアップされた石橋文化会館を背景に、9/23（月・祝）手話言語の国際デー、点灯時間夜6時〜夜9時、講演会や紙灯篭作りの案内が書かれています" loading="lazy">
+              </button>
+              <figcaption>チラシ</figcaption>
+            </figure>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="event-detail">
+        <summary class="ev-summary">
+          <span class="ev-meta"><span class="ev-date">2024年8月25日（日）</span></span>
+          <span class="ev-title-row"><h3>吉田宏氏</h3><span class="ev-toggle" aria-hidden="true"><span class="ev-toggle-label"></span><span class="ev-arrow"></span></span></span>
+        </summary>
+        <div class="ev-body">
+        <dl class="event-dl">
+          <div><dt>場所</dt><dd>福祉会館（久留米市長門石1-1-32）</dd></div>
+        </dl>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid">
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a115.png" data-cap="吉田宏氏 講演会 チラシ（表）" aria-label="吉田宏氏 講演会のチラシ表を拡大表示">
+                <img src="assets/a116.jpg" alt="吉田宏氏講演会のチラシ表。草原の風景を背景に手話をする吉田宏氏の写真と講演内容、8月25日（日）午後1時〜午後4時、場所は福祉会館（久留米市長門石1-1-32）、参加費が書かれています" loading="lazy">
+              </button>
+              <figcaption>表</figcaption>
+            </figure>
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a117.png" data-cap="吉田宏氏 講演会 チラシ（裏）" aria-label="吉田宏氏 講演会のチラシ裏を拡大表示">
+                <img src="assets/a118.jpg" alt="吉田宏氏講演会のチラシ裏。スーツ姿の吉田宏氏の写真とプロフィール、問い合わせ・申し込み先と申込書が書かれています" loading="lazy">
+              </button>
+              <figcaption>裏</figcaption>
+            </figure>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="event-detail">
+        <summary class="ev-summary">
+          <span class="ev-meta"><span class="ev-date">2024年3月3日（日）</span></span>
+          <span class="ev-title-row"><h3>第53回 福岡県ろうあ者 耳の日記念集会</h3><span class="ev-toggle" aria-hidden="true"><span class="ev-toggle-label"></span><span class="ev-arrow"></span></span></span>
+          <span class="ev-speaker">出演：よしもと手話ブ！</span>
+        </summary>
+        <div class="ev-body">
+        <dl class="event-dl">
+          <div><dt>出演</dt><dd>よしもと手話ブ！</dd></div>
+          <div><dt>場所</dt><dd>久留米シティプラザ ザ・グランドホール</dd></div>
+          <div><dt>主催</dt><dd>社会福祉法人 福岡県聴覚障害者協会</dd></div>
+          <div><dt>主管</dt><dd>久留米市ろうあ協会</dd></div>
+        </dl>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid">
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a119.png" data-cap="第53回 福岡県ろうあ者 耳の日記念集会 チラシ（表）" aria-label="第53回 福岡県ろうあ者 耳の日記念集会のチラシ表を拡大表示">
+                <img src="assets/a120.jpg" alt="「第53回 福岡県ろうあ者 耳の日記念集会」のチラシ表。緑色の背景に手話のイラストと「手話は言語 一緒に楽しもう」の文字、よしもと手話ブ！の3人の写真、2024年3月3日（日）開演午後1:00、久留米シティプラザ ザ・グランドホールと書かれています" loading="lazy">
+              </button>
+              <figcaption>表</figcaption>
+            </figure>
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a121.jpg" data-cap="第53回 福岡県ろうあ者 耳の日記念集会 チラシ（裏）" aria-label="第53回 福岡県ろうあ者 耳の日記念集会のチラシ裏を拡大表示">
+                <img src="assets/a122.jpg" alt="「第53回 福岡県ろうあ者 耳の日記念集会」のチラシ裏。よしもと手話ブ！の3人の写真とプロフィール、集会内容（記念式典・記念公演）、問い合わせ・申し込み先が書かれています" loading="lazy">
+              </button>
+              <figcaption>裏</figcaption>
+            </figure>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="event-detail">
+        <summary class="ev-summary">
+          <span class="ev-meta"><span class="ev-date">2023年10月8日（日）</span></span>
+          <span class="ev-title-row"><h3>「私と海外旅行」パラオ編</h3><span class="ev-toggle" aria-hidden="true"><span class="ev-toggle-label"></span><span class="ev-arrow"></span></span></span>
+          <span class="ev-speaker">講師：高野文宏氏</span>
+        </summary>
+        <div class="ev-body">
+        <dl class="event-dl">
+          <div><dt>講師</dt><dd>高野文宏氏</dd></div>
+          <div><dt>場所</dt><dd>久留米市総合福祉会館</dd></div>
+        </dl>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid">
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a123.png" data-cap="講演会「私と海外旅行」パラオ編 チラシ" aria-label="講演会「私と海外旅行」パラオ編のチラシを拡大表示">
+                <img src="assets/a124.jpg" alt="講演会「私と海外旅行」パラオ編のチラシ。パラオの旗を背景に講師・高野文宏氏の写真、令和5年10月8日（日）午後1時〜午後3時、久留米市総合福祉会館、参加費と申し込み先が書かれています" loading="lazy">
+              </button>
+              <figcaption>チラシ</figcaption>
+            </figure>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="event-detail">
+        <summary class="ev-summary">
+          <span class="ev-meta"><span class="ev-date">2023年9月23日（土）</span></span>
+          <span class="ev-title-row"><h3>手話言語の国際デー ブルーライトアップ</h3><span class="ev-toggle" aria-hidden="true"><span class="ev-toggle-label"></span><span class="ev-arrow"></span></span></span>
+        </summary>
+        <div class="ev-body">
+        <dl class="event-dl">
+          <div><dt>場所</dt><dd>石橋文化ホール正面玄関</dd></div>
+        </dl>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid">
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a125.png" data-cap="手話言語の国際デー ブルーライトアップ チラシ" aria-label="手話言語の国際デー ブルーライトアップのチラシを拡大表示">
+                <img src="assets/a126.jpg" alt="「手話言語の国際デー ブルーライトアップ」のチラシ。青い円に白文字のタイトルと手話言語の国際デーのロゴ、「久留米初!!」の文字、2023年9月23日（土）夜7時〜9時、場所は石橋文化ホール正面玄関と書かれています" loading="lazy">
+              </button>
+              <figcaption>チラシ</figcaption>
+            </figure>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="event-detail">
+        <summary class="ev-summary">
+          <span class="ev-meta"><span class="ev-date">2023年8月12日（土）</span></span>
+          <span class="ev-title-row"><h3>「手話 〜昔と今の違い〜」</h3><span class="ev-toggle" aria-hidden="true"><span class="ev-toggle-label"></span><span class="ev-arrow"></span></span></span>
+          <span class="ev-speaker">講師：塚原辰彦氏</span>
+        </summary>
+        <div class="ev-body">
+        <dl class="event-dl">
+          <div><dt>講師</dt><dd>塚原辰彦氏</dd></div>
+          <div><dt>場所</dt><dd>久留米市総合福祉センター</dd></div>
+        </dl>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid">
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a127.jpg" data-cap="講演会「手話 〜昔と今の違い〜」チラシ" aria-label="講演会「手話 〜昔と今の違い〜」のチラシを拡大表示">
+                <img src="assets/a128.jpg" alt="講演会「手話 〜昔と今の違い〜」のチラシ。手話をする講師・塚原辰彦氏の写真、令和5年8月12日（土）受付11時〜・講演12時〜、久留米市総合福祉センター、参加費と申し込み先が書かれています" loading="lazy">
+              </button>
+              <figcaption>チラシ</figcaption>
+            </figure>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="event-detail">
+        <summary class="ev-summary">
+          <span class="ev-meta"><span class="ev-date">2023年8月11日（金）</span></span>
+          <span class="ev-title-row"><h3>手話言語条例について</h3><span class="ev-toggle" aria-hidden="true"><span class="ev-toggle-label"></span><span class="ev-arrow"></span></span></span>
+          <span class="ev-speaker">講師：塚原辰彦氏</span>
+        </summary>
+        <div class="ev-body">
+        <dl class="event-dl">
+          <div><dt>講師</dt><dd>塚原辰彦氏</dd></div>
+          <div><dt>場所</dt><dd>久留米市総合福祉会館</dd></div>
+        </dl>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid">
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a129.jpg" data-cap="手話言語条例についての講演会 チラシ" aria-label="手話言語条例についての講演会のチラシを拡大表示">
+                <img src="assets/a130.jpg" alt="「手話言語条例についての講演会」のチラシ。手話をする講師・塚原辰彦氏の写真、令和5年8月11日（金）受付11時〜・講演12時〜、久留米市総合福祉会館、参加費と申し込み先が書かれています" loading="lazy">
+              </button>
+              <figcaption>チラシ</figcaption>
+            </figure>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="event-detail">
+        <summary class="ev-summary">
+          <span class="ev-meta"><span class="ev-date">2023年6月4日（日）</span></span>
+          <span class="ev-title-row"><h3>講演会「防災について」</h3><span class="ev-toggle" aria-hidden="true"><span class="ev-toggle-label"></span><span class="ev-arrow"></span></span></span>
+          <span class="ev-speaker">講師：藤林詠子氏</span>
+        </summary>
+        <div class="ev-body">
+        <dl class="event-dl">
+          <div><dt>講師</dt><dd>藤林詠子氏（防災士）</dd></div>
+          <div><dt>場所</dt><dd>えーるピア久留米</dd></div>
+        </dl>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid">
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a131.png" data-cap="講演会「防災について」チラシ" aria-label="講演会「防災について」のチラシを拡大表示">
+                <img src="assets/a132.jpg" alt="講演会「防災について」のチラシ。講師の防災士・藤林詠子氏の写真と紹介、2023年6月4日（日）午後1時〜4時、えーるピア久留米、参加費と連絡先が書かれています" loading="lazy">
+              </button>
+              <figcaption>チラシ</figcaption>
+            </figure>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="event-detail">
+        <summary class="ev-summary">
+          <span class="ev-meta"><span class="ev-date">2022年10月10日（月・祝）</span></span>
+          <span class="ev-title-row"><h3>爆弾三姉妹</h3><span class="ev-toggle" aria-hidden="true"><span class="ev-toggle-label"></span><span class="ev-arrow"></span></span></span>
+          <span class="ev-speaker">出演：安室ありさ・菊川れん・六本木奈美恵</span>
+        </summary>
+        <div class="ev-body">
+        <dl class="event-dl">
+          <div><dt>出演</dt><dd>安室ありさ・菊川れん・六本木奈美恵</dd></div>
+          <div><dt>場所</dt><dd>久留米シティプラザ 大会議室</dd></div>
+        </dl>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid">
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a133.jpg" data-cap="爆弾三姉妹 チラシ（表）" aria-label="爆弾三姉妹のチラシ表を拡大表示">
+                <img src="assets/a134.jpg" alt="「爆弾三姉妹」のチラシ表。赤い背景に安室ありさ・菊川れん・六本木奈美恵の3人の写真、2022年10月10日（月・祝）受付12:00・開演13:00、久留米シティプラザ 大会議室と書かれています" loading="lazy">
+              </button>
+              <figcaption>表</figcaption>
+            </figure>
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a135.jpg" data-cap="爆弾三姉妹 チラシ（裏）" aria-label="爆弾三姉妹のチラシ裏を拡大表示">
+                <img src="assets/a136.jpg" alt="「爆弾三姉妹」のチラシ裏。オレンジと黄色の背景に3人の似顔絵イラストと、爆弾三姉妹の紹介・3人のプロフィール、申し込み先が書かれています" loading="lazy">
+              </button>
+              <figcaption>裏</figcaption>
+            </figure>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="event-detail">
+        <summary class="ev-summary">
+          <span class="ev-meta"><span class="ev-date">2022年7月10日（日）</span></span>
+          <span class="ev-title-row"><h3>デフ・エッグズ 久留米に初上陸！</h3><span class="ev-toggle" aria-hidden="true"><span class="ev-toggle-label"></span><span class="ev-arrow"></span></span></span>
+          <span class="ev-speaker">出演：ハオ＆レオ</span>
+        </summary>
+        <div class="ev-body">
+        <dl class="event-dl">
+          <div><dt>出演</dt><dd>デフ・エッグズ（ハオ＆レオ）</dd></div>
+          <div><dt>場所</dt><dd>久留米シティプラザ 中会議室</dd></div>
+        </dl>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid">
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a137.jpg" data-cap="デフ・エッグズ 久留米に初上陸！ チラシ（表）" aria-label="デフ・エッグズ 久留米に初上陸！のチラシ表を拡大表示">
+                <img src="assets/a138.jpg" alt="「デフ・エッグズ 久留米に初上陸！」のチラシ表。青空を背景にデフ・エッグズの2人の写真、「久留米に初上陸！ みんなで笑おう！」と書かれています" loading="lazy">
+              </button>
+              <figcaption>表</figcaption>
+            </figure>
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a139.jpg" data-cap="デフ・エッグズ 久留米に初上陸！ チラシ（裏）" aria-label="デフ・エッグズ 久留米に初上陸！のチラシ裏を拡大表示">
+                <img src="assets/a140.jpg" alt="「デフ・エッグズ 久留米に初上陸！」のチラシ裏。鈴木レオと平本龍之介の似顔絵イラストと紹介、2022年7月10日（日）開演午後1時半、久留米シティプラザ 中会議室、参加費と申し込み先が書かれています" loading="lazy">
+              </button>
+              <figcaption>裏</figcaption>
+            </figure>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="event-detail">
+        <summary class="ev-summary">
+          <span class="ev-meta"><span class="ev-date">2019年11月4日（月・祝）</span></span>
+          <span class="ev-title-row"><h3>音のない世界</h3><span class="ev-toggle" aria-hidden="true"><span class="ev-toggle-label"></span><span class="ev-arrow"></span></span></span>
+          <span class="ev-speaker">出演：芳本・田中</span>
+        </summary>
+        <div class="ev-body">
+        <dl class="event-dl">
+          <div><dt>出演</dt><dd>大阪パントマイムグループ</dd></div>
+          <div><dt>場所</dt><dd>久留米シティプラザ 久留米座</dd></div>
+        </dl>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid">
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a141.jpg" data-cap="音のない世界 チラシ（表）" aria-label="音のない世界のチラシ表を拡大表示">
+                <img src="assets/a142.jpg" alt="「音のない世界」のチラシ表。白塗りのパントマイムの2人のイラスト、2019年11月4日（月・祝）13:00〜15:30、久留米シティプラザ 久留米座と書かれています" loading="lazy">
+              </button>
+              <figcaption>表</figcaption>
+            </figure>
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a143.jpg" data-cap="音のない世界 チラシ（裏）" aria-label="音のない世界のチラシ裏を拡大表示">
+                <img src="assets/a144.jpg" alt="「音のない世界」のチラシ裏。出演する大阪パントマイムグループの田中真吾氏と芳本光司氏の写真とグループの紹介、プログラム（講演『チャップリンとろうあ者』・パントマイム）、申し込み先が書かれています" loading="lazy">
+              </button>
+              <figcaption>裏</figcaption>
+            </figure>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="event-detail">
+        <summary class="ev-summary">
+          <span class="ev-meta"><span class="ev-date">2019年7月6日（土）</span></span>
+          <span class="ev-title-row"><h3>那須英彰＆砂田アトム 演劇公演</h3><span class="ev-toggle" aria-hidden="true"><span class="ev-toggle-label"></span><span class="ev-arrow"></span></span></span>
+          <span class="ev-speaker">出演：那須英彰・砂田アトム</span>
+        </summary>
+        <div class="ev-body">
+        <dl class="event-dl">
+          <div><dt>場所</dt><dd>久留米シティプラザ 久留米座</dd></div>
+        </dl>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid">
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a145.jpg" data-cap="那須英彰＆砂田アトム 演劇公演 チラシ（表）" aria-label="那須英彰＆砂田アトム 演劇公演のチラシ表を拡大表示">
+                <img src="assets/a146.jpg" alt="那須英彰＆砂田アトム演劇公演のチラシ表。那須英彰氏と砂田アトム氏の写真、「豪華爆笑演芝居劇」、2019年7月6日（土）、久留米シティプラザ 久留米座と書かれています" loading="lazy">
+              </button>
+              <figcaption>表</figcaption>
+            </figure>
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a147.jpg" data-cap="那須英彰＆砂田アトム 演劇公演 チラシ（裏）" aria-label="那須英彰＆砂田アトム 演劇公演のチラシ裏を拡大表示">
+                <img src="assets/a148.jpg" alt="那須英彰＆砂田アトム演劇公演のチラシ裏。2人の似顔絵イラストとプロフィール、プログラム、申し込み先が書かれています" loading="lazy">
+              </button>
+              <figcaption>裏</figcaption>
+            </figure>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="event-detail">
+        <summary class="ev-summary">
+          <span class="ev-meta"><span class="ev-date">2018年10月14日（日）</span></span>
+          <span class="ev-title-row"><h3>三室一夫氏</h3><span class="ev-toggle" aria-hidden="true"><span class="ev-toggle-label"></span><span class="ev-arrow"></span></span></span>
+        </summary>
+        <div class="ev-body">
+        <dl class="event-dl">
+          <div><dt>場所</dt><dd>久留米市総合福祉会館</dd></div>
+        </dl>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid">
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a149.jpg" data-cap="三室一夫氏 講演会 チラシ（表）" aria-label="三室一夫氏 講演会のチラシ表を拡大表示">
+                <img src="assets/a150.jpg" alt="三室一夫氏講演会のチラシ表。ピンクの背景に三室一夫氏の写真、「九州初」、10月14日（日）開演10:00・終演15:00、久留米市総合福祉会館と書かれています" loading="lazy">
+              </button>
+              <figcaption>表</figcaption>
+            </figure>
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a151.jpg" data-cap="三室一夫氏 講演会 チラシ（裏）" aria-label="三室一夫氏 講演会のチラシ裏を拡大表示">
+                <img src="assets/a152.jpg" alt="三室一夫氏講演会のチラシ裏。三室一夫氏の紹介、午前の岡村みむりとしてのパフォーマンスショー、午後の北朝鮮を旅して感じたこと、囲む会と申し込み先が書かれています" loading="lazy">
+              </button>
+              <figcaption>裏</figcaption>
+            </figure>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="event-detail">
+        <summary class="ev-summary">
+          <span class="ev-meta"><span class="ev-date">2018年9月2日（日）</span></span>
+          <span class="ev-title-row"><h3>海外旅行体験談</h3><span class="ev-toggle" aria-hidden="true"><span class="ev-toggle-label"></span><span class="ev-arrow"></span></span></span>
+          <span class="ev-speaker">講師：山岸伸夫氏・平本龍之介</span>
+        </summary>
+        <div class="ev-body">
+        <dl class="event-dl">
+          <div><dt>講師</dt><dd>山岸伸夫氏・平本龍之介</dd></div>
+          <div><dt>場所</dt><dd>久留米市総合福祉会館</dd></div>
+        </dl>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid">
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a153.jpg" data-cap="海外旅行体験談講演会 チラシ（表）" aria-label="海外旅行体験談講演会のチラシ表を拡大表示">
+                <img src="assets/a154.jpg" alt="海外旅行体験談講演会のチラシ表。線路の写真を背景に、講師の山岸伸夫氏と平本龍之介の写真、9月2日（日）、久留米市総合福祉会館と書かれています" loading="lazy">
+              </button>
+              <figcaption>表</figcaption>
+            </figure>
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a155.jpg" data-cap="海外旅行体験談講演会 チラシ（裏）" aria-label="海外旅行体験談講演会のチラシ裏を拡大表示">
+                <img src="assets/a156.jpg" alt="海外旅行体験談講演会のチラシ裏。山岸伸夫氏と平本龍之介の紹介、一緒に旅した国、午前・午後の内容と、9月1日（土）の囲む会について書かれています" loading="lazy">
+              </button>
+              <figcaption>裏</figcaption>
+            </figure>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="event-detail">
+        <summary class="ev-summary">
+          <span class="ev-meta"><span class="ev-date">2018年4月8日（日）</span></span>
+          <span class="ev-title-row"><h3>聴導犬って知ってる？体験してみませんか？</h3><span class="ev-toggle" aria-hidden="true"><span class="ev-toggle-label"></span><span class="ev-arrow"></span></span></span>
+        </summary>
+        <div class="ev-body">
+        <dl class="event-dl">
+          <div><dt>場所</dt><dd>久留米市役所2階 くるみホール</dd></div>
+        </dl>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid">
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a157.jpg" data-cap="聴導犬って知ってる？体験してみませんか？ チラシ（表）" aria-label="聴導犬のイベントのチラシ表を拡大表示">
+                <img src="assets/a158.jpg" alt="「聴導犬って知ってる？体験してみませんか？」のチラシ表。犬の顔の大きな写真と聴導犬と人の写真、4月8日（日）午前10時〜午後12時、参加費300円と書かれています" loading="lazy">
+              </button>
+              <figcaption>表</figcaption>
+            </figure>
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a159.jpg" data-cap="聴導犬って知ってる？体験してみませんか？ チラシ（裏）" aria-label="聴導犬のイベントのチラシ裏を拡大表示">
+                <img src="assets/a160.jpg" alt="「聴導犬って知ってる？体験してみませんか？」のチラシ裏。聴導犬とは何かの説明、場所の久留米市役所2階くるみホールと地図、問い合わせ先が書かれています" loading="lazy">
+              </button>
+              <figcaption>裏</figcaption>
+            </figure>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="event-detail">
+        <summary class="ev-summary">
+          <span class="ev-meta"><span class="ev-date">2017年11月26日（日）</span></span>
+          <span class="ev-title-row"><h3>「驚き！裏の日本史」</h3><span class="ev-toggle" aria-hidden="true"><span class="ev-toggle-label"></span><span class="ev-arrow"></span></span></span>
+          <span class="ev-speaker">講師：江副悟史氏</span>
+        </summary>
+        <div class="ev-body">
+        <dl class="event-dl">
+          <div><dt>講師</dt><dd>江副悟史氏</dd></div>
+          <div><dt>場所</dt><dd>久留米市総合福祉会館</dd></div>
+        </dl>
+        <div class="flyers">
+          <h4>チラシ</h4>
+          <p class="flyer-note">画像は軽量版で表示しています。タップすると高画質で拡大して見られます。</p>
+          <div class="flyer-grid">
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a161.png" data-cap="「驚き！裏の日本史」チラシ（表）" aria-label="「驚き！裏の日本史」のチラシ表を拡大表示">
+                <img src="assets/a162.jpg" alt="「驚き！裏の日本史」のチラシ表。オレンジと黄色の背景に手話をする講師・江副悟史氏の写真、「福岡県初 in久留米」「フリートークあります」と書かれています" loading="lazy">
+              </button>
+              <figcaption>表</figcaption>
+            </figure>
+            <figure class="flyer-item">
+              <button type="button" class="flyer-btn" data-full="assets/a163.png" data-cap="「驚き！裏の日本史」チラシ（裏）" aria-label="「驚き！裏の日本史」のチラシ裏を拡大表示">
+                <img src="assets/a164.jpg" alt="「驚き！裏の日本史」のチラシ裏。江副悟史氏の似顔絵イラストと紹介、2017年11月26日（日）10時〜15時半、久留米市総合福祉会館、参加費と申し込み先が書かれています" loading="lazy">
+              </button>
+              <figcaption>裏</figcaption>
+            </figure>
+          </div>
+        </div>
+        </div>
+      </details>
+
+    </div>
+  </section>
+
+
+  <!-- 後援団体紹介 -->
+  <section id="support" aria-labelledby="support-h">
+    <div class="sec-head"><h2 id="support-h">後援団体紹介</h2><span class="en">Supported Organizations</span></div>
+    <p class="sec-lead">久留米市ろうあ協会が後援の依頼を受けて後援した団体と、その行事をご紹介します。</p>
+    <div class="support-grid">
+      <article class="support-card">
+        <div class="sup-top"><span class="support-badge">後援</span><span class="sup-date">2026年11月21日（土）</span></div>
+        <h3>聴覚障害教育支援NPO法人言葉の森くるめ</h3>
+        <p class="sup-event">後援した行事：<b>あつまれ！かいじゅうの森</b>（久留米シティプラザ内 六角堂広場）</p>
+        <p>きこえない・きこえにくい人も、きこえる人も、手話を真ん中にコミュニケーションを楽しむイベントです。久留米市ろうあ協会は後援し、展示・交流ブースで「手話教室」を出しました。</p>
+        <p><a class="sup-link" href="#past-event">行事の詳しい内容は「過去のイベント紹介」へ</a></p>
+      </article>
+    </div>
+    <div class="shuwa-note">
+      <span class="shuwa-note-label">後援のご依頼</span>
+      <p>行事の後援をご希望の団体は、<a href="#contact">お問い合わせ</a>からご相談ください。後援が決まった団体は、このページでご紹介します。</p>
+    </div>
+  </section>
+
+
+<!-- お問い合わせ -->
+  <section id="contact" aria-labelledby="contact-h">
+    <div class="membership">
+      <div class="membership-head">
+        <h3>入会案内・会費</h3>
+      </div>
+      <table class="fee-table">
+        <thead><tr><th>会員種別</th><th style="text-align:right">会費</th></tr></thead>
+        <tbody>
+          <tr><td>単独会員</td><td class="fee">3,500円</td></tr>
+          <tr><td>夫婦会員</td><td class="fee">6,000円</td></tr>
+          <tr><td>家族会員</td><td class="fee">8,500円</td></tr>
+          <tr><td>賛助会員</td><td class="fee">3,500円</td></tr>
+        </tbody>
+      </table>
+      <div class="supporter">
+        <h4>賛助会員を募集しています ― 私たちの活動を応援してください</h4>
+        <p>久留米市ろうあ協会は、聞こえない人と聞こえる人が共に暮らしやすい久留米を目指して活動しています。手話の普及も、災害のときに情報が届くしくみづくりも、応援してくださる皆さんに支えられています。「手話はまだできないけれど、何か力になりたい」― その気持ちが、私たちの一番の力になります。ぜひ賛助会員として応援してください。</p>
+        <div class="supporter-merits">
+          <h5>賛助会員のメリット</h5>
+          <ul>
+            <li>協会のイベントに会員価格で参加できます</li>
+            <li>会報「くるろう新聞」が届きます</li>
+          </ul>
+          <p style="margin:10px 0 0;font-size:16px;line-height:1.85">会報『くるろう新聞』は、会員・賛助会員のみなさんにお届けしています。デフ漫画家・平本龍之介の『思い出は夕日と共に』が読めます。</p>
+        </div>
+        <p class="supporter-condition">賛助会員は、久留米市外の方も入会できます。聞こえる方も、障害のある方も、どなたでも入会できます。</p>
+        <p class="supporter-fee"><strong>賛助会員 3,500円</strong> ／ 申し込みは事務局まで</p>
+      </div>
+      <div class="conditions">
+        <h4>条件</h4>
+        <p>(1)　正会員は久留米市在住者で身体障害者手帳を所持する者とする。</p>
+        <p>(2)　賛助会員は本会の趣旨に賛同する者又は会員の福祉に寄与する者。市外の方も可。聴者・障害者を問いません。</p>
+        <p>(3)　18歳以上を条件とする。</p>
+      </div>
+      <div class="recruit">
+        <h4>会員募集中！</h4>
+        <p>久留米市ろうあ協会では、いっしょに活動する会員を募集しています。手話で話せる仲間がたくさんいます。行事や学習会に参加してみませんか？ くわしくは事務局まで連絡してください。</p>
+      </div>
+    </div>
+    <div class="contact">
+      <h2 id="contact-h">お問い合わせ・入会のご案内</h2>
+      <p class="intro">協会の活動に興味のある方、入会を考えている方、手話や聞こえないことについて知りたい方は、事務局までご連絡ください。</p>
+      <div class="office">
+        <h3>事務局の連絡先</h3>
+        <dl class="office-dl">
+          <div class="wide"><dt>住所</dt><dd>〒839-0852 久留米市高良内町666</dd></div>
+          <div><dt>FAX</dt><dd>0942-70-4063</dd></div>
+          <div><dt>SMS</dt><dd>070-4171-1333</dd></div>
+          <div><dt>電話</dt><dd>050-3605-6575</dd></div>
+          <div><dt>LINE ID</dt><dd>kurumeroua</dd></div>
+          <div class="wide"><dt>メール</dt><dd><a href="mailto:kurume.roukyo@gmail.com">kurume.roukyo@gmail.com</a></dd></div>
+        </dl>
+      </div>
+      <div class="sns">
+        <h3>SNSで情報発信中</h3>
+        <p>手話はもちろん、暮らしやイベント情報など、生活に役立つ情報をさまざまな方法で発信しています。ぜひフォローしてください。</p>
+        <div class="sns-list">
+          <span>LINE ID：kurumeroua</span>
+          <a href="https://www.facebook.com/kurumeshirouakyoukai/" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="https://www.instagram.com/kurume_city_deaf_association" target="_blank" rel="noopener noreferrer">久留米市ろうあ協会のインスタグラム</a>
+          <a href="https://www.instagram.com/kurume_shuwano_kai" target="_blank" rel="noopener noreferrer">久留米手話の会インスタグラム</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="kasuri-strip" aria-hidden="true"></div>
+<footer>
+  <div class="wrap">
+    <div class="footer-brand"><img class="footer-logo" src="assets/a004.png" alt="久留米市ろうあ協会のロゴマーク"><span><b style="color:var(--ink)">久留米市ろうあ協会</b>　― 聞こえない人と聞こえる人が共に暮らしやすい久留米市を目指して</span></div>
+    <div>昭和50年（1975年）発足・51年目（2026年）</div>
+  </div>
+</footer>
+
+<div class="lightbox" id="flyerLightbox" role="dialog" aria-modal="true" aria-label="写真の拡大表示" hidden>
+  <button type="button" class="lightbox-close" id="flyerLightboxClose">✕ 閉じる</button>
+  <div class="lightbox-loading" id="flyerLightboxLoading" hidden>高画質の写真を読み込んでいます…</div>
+  <div id="flyerLightboxImgWrap"></div>
+  <div class="lightbox-cap" id="flyerLightboxCap"></div>
+</div>
+<script>
+(function(){
+  var box = document.getElementById('flyerLightbox');
+  var wrap = document.getElementById('flyerLightboxImgWrap');
+  var img = document.createElement('img');
+  wrap.appendChild(img);
+  var cap = document.getElementById('flyerLightboxCap');
+  var loading = document.getElementById('flyerLightboxLoading');
+  var closeBtn = document.getElementById('flyerLightboxClose');
+  var lastFocus = null;
+  img.addEventListener('load', function(){ loading.hidden = true; });
+  function openBox(src, caption, alt){
+    lastFocus = document.activeElement;
+    loading.hidden = false;
+    img.src = src;
+    img.alt = alt || caption || '';
+    if (img.complete && img.naturalWidth) loading.hidden = true;
+    cap.textContent = caption || '';
+    box.hidden = false;
+    box.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    closeBtn.focus();
+  }
+  function closeBox(){
+    box.classList.remove('open');
+    box.hidden = true;
+    img.removeAttribute('src');
+    document.body.style.overflow = '';
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  var btns = document.querySelectorAll('[data-full]');
+  for (var i = 0; i < btns.length; i++) {
+    (function(btn){
+      function openFromBtn(){
+        var inner = btn.querySelector('img');
+        openBox(btn.getAttribute('data-full'), btn.getAttribute('data-cap'), inner ? inner.alt : '');
+      }
+      btn.addEventListener('click', openFromBtn);
+      if (!/^(BUTTON|A)$/.test(btn.tagName)) {
+        btn.addEventListener('keydown', function(e){
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openFromBtn(); }
+        });
+      }
+    })(btns[i]);
+  }
+  closeBtn.addEventListener('click', closeBox);
+  box.addEventListener('click', function(e){ if (e.target === box) closeBox(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && box.classList.contains('open')) closeBox(); });
+})();
+</script>
+<script>
+(function(){
+  var facades = document.querySelectorAll('.video-facade');
+  for (var i = 0; i < facades.length; i++) {
+    (function(btn){
+      btn.addEventListener('click', function(){
+        var video = document.createElement('video');
+        video.src = btn.getAttribute('data-video');
+        video.poster = btn.getAttribute('data-poster');
+        video.controls = true;
+        video.autoplay = true;
+        video.setAttribute('playsinline', '');
+        video.setAttribute('preload', 'metadata');
+        var img = btn.querySelector('img');
+        video.setAttribute('aria-label', img ? img.alt : '動画');
+        btn.replaceWith(video);
+        var p = video.play();
+        if (p && p.catch) p.catch(function(){});
+      });
+    })(facades[i]);
+  }
+})();
+</script>
+</body>
+</html>
